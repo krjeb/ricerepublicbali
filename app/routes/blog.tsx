@@ -4,7 +4,7 @@ import type { Route } from './+types/home';
 import { cn } from '~/lib/utils';
 
 export function meta({}: Route.MetaArgs) {
-  return [{ title: 'About | Rice Republic Bali' }];
+  return [{ title: 'Blog | Rice Republic Bali' }];
 }
 
 export default function blog() {
