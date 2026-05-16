@@ -3,11 +3,14 @@ import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'vite';
 import tsconfigPaths from 'vite-tsconfig-paths';
 import { ViteImageOptimizer } from 'vite-plugin-image-optimizer';
+import { vercelPreset } from '@vercel/react-router/vite';
 
 export default defineConfig({
   plugins: [
     tailwindcss(),
-    reactRouter(),
+    reactRouter({
+      presets: [vercelPreset()],
+    }),
     tsconfigPaths(),
     ViteImageOptimizer({
       test: /\.(jpe?g|png|gif|tiff|webp|svg|avif)$/i,
