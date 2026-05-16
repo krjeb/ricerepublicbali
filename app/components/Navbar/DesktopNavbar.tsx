@@ -1,0 +1,112 @@
+import { Link } from 'react-router';
+import { motion, type Variants } from 'framer-motion';
+import { LOGO_SRC } from './constants';
+import { ViewMenuButton } from '../Home/QuickMenu';
+import { useMenu } from '~/context/MenuContext';
+
+const NAV_LINKS = [
+  { name: 'Home', to: '/' },
+  { name: 'About', to: '/about' },
+  { name: 'Blog', to: '/blog' },
+  { name: 'Gallery', to: '/gallery' },
+];
+
+const containerVariants: Variants = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: {
+      delayChildren: 0.8,
+      staggerChildren: 0.1,
+    },
+  },
+};
+
+const itemVariants: Variants = {
+  hidden: { scale: 0, opacity: 0 },
+  visible: {
+    scale: 1,
+    opacity: 1,
+    transition: { type: 'spring', stiffness: 300, damping: 24 },
+  },
+};
+
+function NavLink({ name, to }: { name: string; to: string }) {
+  return (
+    <Link to={to}>
+      <motion.span
+        className="font-lazydog text-rrb-yellow relative block cursor-pointer text-[28px] tracking-tight filter-[drop-shadow(0px_2px_0px_var(--color-black))]"
+        style={{
+          WebkitTextStroke: '4px black',
+          paintOrder: 'stroke fill',
+        }}
+        whileHover={{ color: `var(--color-rrb-white)`, scale: 1.1 }}
+        whileTap={{
+          color: 'var(--color-rrb-yellow)',
+          y: -5,
+          transition: { duration: 0.05 },
+        }}
+      >
+        {name}
+      </motion.span>
+    </Link>
+  );
+}
+
+interface NavbarProps {
+  variant?: 'yellow' | 'orange' | 'white';
+}
+
+export function DesktopNavbar({ variant = 'yellow' }: NavbarProps) {
+  const { openMenu, closeMenu, isOpen } = useMenu();
+
+  return (
+    <motion.nav
+      initial="hidden"
+      animate="visible"
+      variants={containerVariants}
+      className="absolute top-0 left-0 z-50 hidden w-full items-center justify-between px-12 py-4 md:flex"
+    >
+      {/* LEFT SIDE: Home, About, Blog */}
+      <div className="relative top-4 left-4 flex gap-14">
+        {NAV_LINKS.slice(0, 3).map((link) => (
+          <motion.div key={link.name} variants={itemVariants}>
+            <NavLink name={link.name} to={link.to} />
+          </motion.div>
+        ))}
+      </div>
+
+      {/* CENTER: Logo */}
+      <motion.div
+        className="absolute top-4 left-1/2 -translate-x-1/2"
+        variants={itemVariants}
+      >
+        <Link key="Home" to="/">
+          <img
+            src={LOGO_SRC[variant]}
+            alt="Rice Republic Bali logo"
+            className="h-26 w-auto active:scale-95"
+          />
+        </Link>
+      </motion.div>
+
+      {/* RIGHT SIDE: Gallery, Menu */}
+      <div className="relative top-4 right-4 flex items-center gap-14">
+        {NAV_LINKS.slice(3, 4).map((link) => (
+          <motion.div key={link.name} variants={itemVariants}>
+            <NavLink name={link.name} to={link.to} />
+          </motion.div>
+        ))}
+
+        {/* MENU BUTTON */}
+        <div
+          className="relative"
+          onMouseEnter={openMenu}
+          onMouseLeave={closeMenu}
+        >
+          <ViewMenuButton isOpen={isOpen} />
+        </div>
+      </div>
+    </motion.nav>
+  );
+}

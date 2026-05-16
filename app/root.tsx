@@ -1,0 +1,67 @@
+import { useState } from 'react';
+import { Links, Meta, Outlet, Scripts, ScrollRestoration } from 'react-router';
+import { Navbar } from './components/Navbar';
+import { Footer } from './components/Footer';
+import { MenuProvider } from './context/MenuContext';
+import { MenuOverlay } from './components/Home/QuickMenu';
+
+import './app.css';
+
+export const links = () => [
+  { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
+  {
+    rel: 'preconnect',
+    href: 'https://fonts.gstatic.com',
+    crossOrigin: 'anonymous',
+  },
+];
+
+export default function App() {
+  const [navVariant, setNavVariant] = useState<'yellow' | 'orange' | 'white'>(
+    'yellow'
+  );
+  const [footerVariant, setFooterVariant] = useState<
+    'yellow' | 'orange' | 'white' | 'menuPage'
+  >('yellow');
+
+  // Background color based on current footer variant
+  const getBodyBackground = () => {
+    switch (footerVariant) {
+      case 'yellow':
+        return 'bg-bg-white';
+      case 'orange':
+        return 'bg-rrb-orange';
+      case 'white':
+        return 'bg-rrb-orange';
+      case 'menuPage':
+        return 'bg-[#fe6305]';
+      default:
+        return 'bg-bg-white';
+    }
+  };
+
+  return (
+    <html lang="en">
+      <head>
+        <meta charSet="utf-8" />
+        <meta
+          name="viewport"
+          content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+        />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <Meta />
+        <Links />
+      </head>
+      <body className={`font-inter ${getBodyBackground()}`}>
+        <MenuProvider>
+          <Navbar variant={navVariant} />
+          <MenuOverlay />
+          <Outlet context={{ setNavVariant, setFooterVariant }} />
+          <ScrollRestoration />
+          <Scripts />
+          <Footer footerVariant={footerVariant} />
+        </MenuProvider>
+      </body>
+    </html>
+  );
+}
