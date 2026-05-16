@@ -14,7 +14,7 @@ export interface MenuCategory {
 }
 
 export const MENU_CATEGORIES: MenuCategory[] = [
-  { label: 'Recommend', imageSrc: RecommendImg, href: 'recommend' },
+  { label: 'Recommend', imageSrc: RecommendImg, href: 'recommended' },
   { label: 'Spicy', imageSrc: SpicyImg, href: 'spicy' },
   { label: 'Vegetarian', imageSrc: VegetarianImg, href: 'vegetarian' },
   { label: 'Fried Rice', imageSrc: FriedRiceImg, href: 'fried-rice' },
