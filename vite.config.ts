@@ -1,9 +1,9 @@
-import { reactRouter } from '@react-router/dev/vite';
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'vite';
 import tsconfigPaths from 'vite-tsconfig-paths';
 import { ViteImageOptimizer } from 'vite-plugin-image-optimizer';
 import { vercelPreset } from '@vercel/react-router/vite';
+import { reactRouter } from '@react-router/dev/vite';
 
 export default defineConfig({
   plugins: [
@@ -27,7 +27,6 @@ export default defineConfig({
             params: {
               overrides: {
                 cleanupNumericValues: false,
-                removeViewBox: false,
               },
             },
           },
