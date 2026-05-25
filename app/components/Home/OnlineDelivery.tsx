@@ -72,16 +72,26 @@ export const OnlineDelivery = ({ onClose }: Props) => {
             WE'RE AVAILABLE IN
           </h2>
           <div className="mt-1 flex flex-row items-center justify-center">
-            <img
-              src="/gojek.png"
-              className="mt-0.5 -ml-2 h-10 w-10 object-contain"
-              alt="Gojek"
-            />
-            <img
-              src="/grab.png"
-              className="ml-1 h-8 w-20 object-contain"
-              alt="Grab"
-            />
+            <picture>
+              <source srcSet="/gojek.webp" type="image/webp" />
+              <img
+                src="/gojek.png"
+                className="mt-0.5 -ml-2 h-10 w-10 object-contain"
+                alt="Gojek"
+                width={40}
+                height={40}
+              />
+            </picture>
+            <picture>
+              <source srcSet="/grab.webp" type="image/webp" />
+              <img
+                src="/grab.png"
+                className="ml-1 h-8 w-20 object-contain"
+                alt="Grab"
+                width={80}
+                height={32}
+              />
+            </picture>
           </div>
         </div>
 
@@ -89,11 +99,16 @@ export const OnlineDelivery = ({ onClose }: Props) => {
         <div className="relative mt-4 flex items-center gap-5 rounded-3xl border-[1.5px] border-black px-3 pt-4 pb-5">
           {/* Image Box */}
           <div className="relative -mt-2 -mr-2 h-16 w-24 shrink-0 overflow-hidden rounded-2xl shadow-[0px_0px_4px_#00000040]">
-            <img
-              src="/delivery.png"
-              className="h-full w-full scale-136 object-cover"
-              alt="Canggu"
-            />
+            <picture>
+              <source srcSet="/delivery.webp" type="image/webp" />
+              <img
+                src="/delivery.png"
+                className="h-full w-full scale-136 object-cover"
+                alt="Canggu"
+                width={192}
+                height={192}
+              />
+            </picture>
             {/* Text Overlay */}
             <div className="absolute inset-0 flex flex-col items-center justify-center">
               <p className="font-lazydog text-center text-[20px] leading-none tracking-tighter text-white uppercase drop-shadow-[1px_1px_0px_black]">
@@ -135,11 +150,16 @@ export const OnlineDelivery = ({ onClose }: Props) => {
         <div className="mt-3 flex items-center gap-5 rounded-3xl border-[1.5px] border-black px-3 py-2">
           {/* Image Box */}
           <div className="relative -mr-2 ml-1 h-22 w-22 shrink-0 overflow-hidden rounded-2xl shadow-[0px_0px_4px_#00000040]">
-            <img
-              src="/delivery.png"
-              className="h-full w-full object-cover"
-              alt="Umalas"
-            />
+            <picture>
+              <source srcSet="/delivery.webp" type="image/webp" />
+              <img
+                src="/delivery.png"
+                className="h-full w-full object-cover"
+                alt="Umalas"
+                width={192}
+                height={192}
+              />
+            </picture>
           </div>
 
           {/* Text Content */}
