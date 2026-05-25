@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router';
 import { Menu, X, ChevronDown } from 'lucide-react';
-import { COLOR_MAP, LOGO_SRC } from './constants';
+import { COLOR_MAP, LOGO_COMPONENT, LOGO_COLOR_CLASS } from './constants';
 
 const NAV_LINKS = [
   { label: 'Home', href: '/' },
@@ -98,6 +98,7 @@ interface NavbarProps {
 
 export function MobileNavbar({ variant = 'yellow' }: NavbarProps) {
   const [isOpen, setIsOpen] = useState(false);
+  const Logo = LOGO_COMPONENT[variant];
 
   // Scroll-lock logic
   useEffect(() => {
@@ -127,10 +128,10 @@ export function MobileNavbar({ variant = 'yellow' }: NavbarProps) {
           {/* CENTER LOGO */}
           <div className="flex justify-center">
             <Link to="/" className="transition-transform active:scale-90">
-              <img
-                src={LOGO_SRC[variant]}
-                alt="Rice Republic Bali logo"
-                className="h-24 w-auto"
+              <Logo
+                className={`-my-12 h-56 w-auto ${LOGO_COLOR_CLASS[variant]}`}
+                role="img"
+                aria-label="Rice Republic Bali logo"
               />
             </Link>
           </div>

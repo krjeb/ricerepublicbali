@@ -2,12 +2,14 @@ import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'vite';
 import tsconfigPaths from 'vite-tsconfig-paths';
 import { ViteImageOptimizer } from 'vite-plugin-image-optimizer';
+import svgr from 'vite-plugin-svgr';
 import { vercelPreset } from '@vercel/react-router/vite';
 import { reactRouter } from '@react-router/dev/vite';
 
 export default defineConfig({
   plugins: [
     tailwindcss(),
+    svgr(),
     reactRouter({
       presets: [vercelPreset()],
     }),

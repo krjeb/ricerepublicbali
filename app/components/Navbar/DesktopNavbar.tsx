@@ -1,6 +1,6 @@
 import { Link } from 'react-router';
 import { motion, type Variants } from 'framer-motion';
-import { LOGO_SRC } from './constants';
+import { LOGO_COMPONENT, LOGO_COLOR_CLASS } from './constants';
 import { ViewMenuButton } from '../Home/QuickMenu';
 import { useMenu } from '~/context/MenuContext';
 
@@ -59,6 +59,7 @@ interface NavbarProps {
 
 export function DesktopNavbar({ variant = 'yellow' }: NavbarProps) {
   const { openMenu, closeMenu, isOpen } = useMenu();
+  const Logo = LOGO_COMPONENT[variant];
 
   return (
     <motion.nav
@@ -82,10 +83,10 @@ export function DesktopNavbar({ variant = 'yellow' }: NavbarProps) {
         variants={itemVariants}
       >
         <Link key="Home" to="/">
-          <img
-            src={LOGO_SRC[variant]}
-            alt="Rice Republic Bali logo"
-            className="h-26 w-auto active:scale-95"
+          <Logo
+            className={`-my-12 h-52 w-auto active:scale-95 ${LOGO_COLOR_CLASS[variant]}`}
+            role="img"
+            aria-label="Rice Republic Bali logo"
           />
         </Link>
       </motion.div>

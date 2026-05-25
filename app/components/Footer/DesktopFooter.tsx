@@ -1,5 +1,5 @@
 import { Link } from 'react-router';
-import logoYellow from '~/assets/images/branding/logo-yellow.svg';
+import LogoYellow from '~/assets/images/branding/logo-monochrome.svg?react';
 
 const NAV_LINKS = [
   { name: 'Home', to: '/' },
@@ -46,10 +46,10 @@ export function DesktopFooter({
         <section
           className={`${cardClass} flex h-50 items-center justify-center px-8`}
         >
-          <img
-            src={logoYellow}
-            alt="Rice Republic Bali logo"
-            className="h-45 w-auto"
+          <LogoYellow
+            className="-mx-20 -mb-4 h-86 w-auto text-[#ffee06]"
+            role="img"
+            aria-label="Rice Republic Bali logo"
           />
         </section>
 
