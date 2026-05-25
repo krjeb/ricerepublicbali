@@ -5,6 +5,7 @@ import { Footer } from './components/Footer';
 import { MenuProvider } from './context/MenuContext';
 import { MenuOverlay } from './components/Home/QuickMenu';
 import { Analytics } from '@vercel/analytics/react';
+import { SpeedInsights } from '@vercel/speed-insights/remix';
 
 import './app.css';
 
@@ -63,6 +64,7 @@ export default function App() {
           <Footer footerVariant={footerVariant} />
         </MenuProvider>
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
