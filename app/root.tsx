@@ -4,6 +4,7 @@ import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { MenuProvider } from './context/MenuContext';
 import { MenuOverlay } from './components/Home/QuickMenu';
+import { Analytics } from '@vercel/analytics/react';
 
 import './app.css';
 
@@ -61,6 +62,7 @@ export default function App() {
           <Scripts />
           <Footer footerVariant={footerVariant} />
         </MenuProvider>
+        <Analytics />
       </body>
     </html>
   );
