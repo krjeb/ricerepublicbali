@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback } from 'react';
-import { motion, AnimatePresence, type PanInfo } from 'framer-motion';
+import { motion, AnimatePresence, type PanInfo } from '~/lib/motion';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { DISHES } from './dishes.data';
 import { cn } from '~/lib/utils';

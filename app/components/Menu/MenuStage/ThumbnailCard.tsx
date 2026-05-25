@@ -1,5 +1,5 @@
 import { useRef, type CSSProperties } from 'react';
-import { motion } from 'framer-motion';
+import { motion } from '~/lib/motion';
 import { type MenuItem } from '../menu.data';
 import { cn } from '~/lib/utils';
 

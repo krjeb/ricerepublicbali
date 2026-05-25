@@ -11,7 +11,7 @@ import {
   AnimatePresence,
   LayoutGroup,
   type PanInfo,
-} from 'framer-motion';
+} from '~/lib/motion';
 import { type MenuItem } from '../menu.data';
 import { ThumbnailCard } from './ThumbnailCard';
 import { cn } from '~/lib/utils';

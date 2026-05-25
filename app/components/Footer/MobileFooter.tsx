@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router';
-import { motion } from 'framer-motion';
+import { motion } from '~/lib/motion';
 
 const NAV_LINKS = [
   { label: 'Home', href: '/' },

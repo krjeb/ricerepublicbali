@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { motion, AnimatePresence, type PanInfo } from 'framer-motion';
+import { motion, AnimatePresence, type PanInfo } from '~/lib/motion';
 import { MoveLeft, Star } from 'lucide-react';
 import { REVIEWS } from './reviews.data';
 import { cn } from '~/lib/utils';

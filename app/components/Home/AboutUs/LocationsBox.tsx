@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef, act } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion, AnimatePresence } from '~/lib/motion';
 import { cn } from '~/lib/utils';
 import { MapPin } from 'lucide-react';
 

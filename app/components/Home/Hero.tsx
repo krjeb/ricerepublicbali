@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react';
 import { cn } from '../../lib/utils';
 import { QuickMenu } from './QuickMenu';
-import { motion, type Variants } from 'framer-motion';
+import { motion, type Variants } from '~/lib/motion';
 import heroVideo from '~/assets/images/background/hero-video.mp4';
 import heroLeft from '~/assets/images/background/hero-left.jpg';
 import heroCenter from '~/assets/images/background/hero-center.jpeg';

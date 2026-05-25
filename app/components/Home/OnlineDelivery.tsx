@@ -1,7 +1,7 @@
 import { Star } from 'lucide-react';
 import { useEffect } from 'react';
 import { cn } from '~/lib/utils';
-import { motion, type Variants } from 'framer-motion';
+import { motion, type Variants } from '~/lib/motion';
 
 interface Props {
   onClose: () => void;

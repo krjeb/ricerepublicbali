@@ -1,5 +1,5 @@
 import { Link } from 'react-router';
-import { motion } from 'framer-motion';
+import { motion } from '~/lib/motion';
 import { useEffect, useRef, useState } from 'react';
 import { cn } from '~/lib/utils';
 import { ClipboardList, ChevronDown } from 'lucide-react';

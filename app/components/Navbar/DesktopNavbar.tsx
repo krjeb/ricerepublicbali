@@ -1,5 +1,5 @@
 import { Link } from 'react-router';
-import { motion, type Variants } from 'framer-motion';
+import { motion, type Variants } from '~/lib/motion';
 import { LOGO_COMPONENT, LOGO_COLOR_CLASS } from './constants';
 import { ViewMenuButton } from '../Home/QuickMenu';
 import { useMenu } from '~/context/MenuContext';

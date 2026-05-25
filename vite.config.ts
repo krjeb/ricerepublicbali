@@ -5,9 +5,11 @@ import { ViteImageOptimizer } from 'vite-plugin-image-optimizer';
 import svgr from 'vite-plugin-svgr';
 import { vercelPreset } from '@vercel/react-router/vite';
 import { reactRouter } from '@react-router/dev/vite';
+import { visualizer } from 'rollup-plugin-visualizer';
 
 export default defineConfig({
   plugins: [
+    visualizer({ open: true, gzipSize: true }),
     tailwindcss(),
     svgr(),
     reactRouter({
@@ -41,4 +43,19 @@ export default defineConfig({
       avif: { lossless: false, quality: 70 },
     }),
   ],
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (
+            id.includes('framer-motion') ||
+            id.includes('motion-dom') ||
+            id.includes('motion-utils')
+          ) {
+            return 'framer-motion';
+          }
+        },
+      },
+    },
+  },
 });
