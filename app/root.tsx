@@ -6,17 +6,9 @@ import { MenuProvider } from './context/MenuContext';
 import { MenuOverlay } from './components/Home/QuickMenu';
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
+import '@fontsource-variable/inter';
 
 import './app.css';
-
-export const links = () => [
-  { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
-  {
-    rel: 'preconnect',
-    href: 'https://fonts.gstatic.com',
-    crossOrigin: 'anonymous',
-  },
-];
 
 export default function App() {
   const [navVariant, setNavVariant] = useState<'yellow' | 'orange' | 'white'>(
