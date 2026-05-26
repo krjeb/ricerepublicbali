@@ -10,6 +10,23 @@ import '@fontsource-variable/inter';
 
 import './app.css';
 
+export const links = () => [
+  {
+    rel: 'preload',
+    as: 'font',
+    type: 'font/woff2',
+    crossOrigin: 'anonymous',
+    href: '/assets/inter-latin-wght-normal-Dx4kXJAl.woff2',
+  },
+  {
+    rel: 'preload',
+    as: 'font',
+    type: 'font/woff2',
+    crossOrigin: 'anonymous',
+    href: '/assets/lazydog-BoNHUU02.woff2',
+  },
+];
+
 export default function App() {
   const [navVariant, setNavVariant] = useState<'yellow' | 'orange' | 'white'>(
     'yellow'

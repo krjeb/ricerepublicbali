@@ -32,19 +32,21 @@ export default function Home() {
   const deliveryPopupStorageKey = 'rice-republic-online-delivery-seen';
 
   useEffect(() => {
-    setNavVariant('yellow');
-    setFooterVariant('yellow');
-  }, [setNavVariant, setFooterVariant]);
+    if (window.sessionStorage.getItem(deliveryPopupStorageKey) === 'true')
+      return;
 
-  useEffect(() => {
-    if (window.sessionStorage.getItem(deliveryPopupStorageKey) === 'true') return;
-    window.sessionStorage.setItem(deliveryPopupStorageKey, 'true');
+    const show = () => {
+      window.sessionStorage.setItem(deliveryPopupStorageKey, 'true');
+      setTimeout(() => setShowDelivery(true), 500);
+    };
 
-    const timer = setTimeout(() => {
-      setShowDelivery(true);
-    }, 5000);
+    if (document.readyState === 'complete') {
+      show();
+    } else {
+      window.addEventListener('load', show, { once: true });
+    }
 
-    return () => clearTimeout(timer);
+    return () => window.removeEventListener('load', show);
   }, []);
 
   useEffect(() => {
