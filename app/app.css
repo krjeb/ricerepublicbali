@@ -20,6 +20,9 @@
   --color-rrb-orange: #ff6827;
   --color-rrb-white: #ffffff;
   --color-bg-white: #f5f4f0;
+
+  --animate-card-in-mobile: card-in-mobile 2.0s 1.0s cubic-bezier(0.16, 1, 0.3, 1) both;
+  --animate-card-in-desktop: card-in-desktop 2.0s 1.0s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 @keyframes marquee {
@@ -103,4 +106,27 @@ body {
   color: var(--color-black);
   font-family: var(--font-inter);
   -webkit-font-smoothing: antialiased;
+}
+
+/* Animation for OnlineDelivery */
+@keyframes card-in-mobile {
+  from {
+    opacity: 0;
+    transform: translateY(50px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes card-in-desktop {
+  from {
+    opacity: 0;
+    transform: translateX(-50px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
 }

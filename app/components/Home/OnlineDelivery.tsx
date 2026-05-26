@@ -1,7 +1,6 @@
 import { Star } from 'lucide-react';
 import { useEffect } from 'react';
 import { cn } from '~/lib/utils';
-import { motion, type Variants } from '~/lib/motion';
 
 interface Props {
   onClose: () => void;
@@ -32,22 +31,6 @@ export const OnlineDelivery = ({ onClose }: Props) => {
 
   const isDesktop = typeof window !== 'undefined' && window.innerWidth >= 768;
 
-  const cardVariants: Variants = {
-    hidden: {
-      opacity: 1,
-      y: isDesktop ? 0 : 50,    // Slide up (mobile)
-      x: isDesktop ? -50 : 0,   // Slide right (desktop)
-      scale: 0.95,
-    },
-    visible: {
-      opacity: 1,
-      y: 0,
-      x: 0,
-      scale: 1,
-      transition: { type: 'tween', damping: 100, stiffness: 300 },
-    },
-  };
-
   return (
     <div
       className={cn(
@@ -56,14 +39,12 @@ export const OnlineDelivery = ({ onClose }: Props) => {
       )}
     >
       {/* MAIN CARD CONTAINER */}
-      <motion.div
-        variants={cardVariants}
-        initial="hidden"
-        animate="visible"
+      <div
         className={cn(
           'bg-bg-white relative w-fit',
           'max-w-105 border-3 border-black px-4 pt-8 pb-4 shadow-[0px_10px_0px_0px_black]',
-          'pointer-events-auto'
+          'pointer-events-auto',
+          isDesktop ? 'animate-card-in-desktop' : 'animate-card-in-mobile'
         )}
       >
         {/* TOP HEADER SECTION */}
@@ -201,7 +182,7 @@ export const OnlineDelivery = ({ onClose }: Props) => {
             Alright
           </span>
         </button>
-      </motion.div>
+      </div>
     </div>
   );
 };

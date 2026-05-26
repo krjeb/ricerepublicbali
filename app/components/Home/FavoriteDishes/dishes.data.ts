@@ -1,4 +1,4 @@
-import republicFriedRice from "~/assets/images/dishes/fried-rice/republic-fried-rice.png";
+import republicFriedRice from "~/assets/images/dishes/fried-rice/republic-fried-rice.webp";
 import chickenPadThai from "~/assets/images/dishes/pad-thai/chicken-pad-thai.png";
 import republicFriedNoodles from "~/assets/images/dishes/noodles/republic-fried-noodles.png";
 import wagyuFriedRice from "~/assets/images/dishes/fried-rice/wagyu-fried-rice.png";

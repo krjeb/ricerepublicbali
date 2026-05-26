@@ -1,5 +1,5 @@
 // Fried Rice imports
-import republicFriedRice from "~/assets/images/dishes/fried-rice/republic-fried-rice.png";
+import republicFriedRice from "~/assets/images/dishes/fried-rice/republic-fried-rice.webp";
 import wagyuFriedRice from "~/assets/images/dishes/fried-rice/wagyu-fried-rice.png";
 import yangzhouFriedRice from "~/assets/images/dishes/fried-rice/yangzhou-fried-rice.png";
 import kampungFriedRice from "~/assets/images/dishes/fried-rice/kampung-fried-rice.png";
