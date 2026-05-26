@@ -34,9 +34,9 @@ export const OnlineDelivery = ({ onClose }: Props) => {
 
   const cardVariants: Variants = {
     hidden: {
-      opacity: 0,
-      y: isDesktop ? 0 : 50, // Slide up (mobile))
-      x: isDesktop ? -50 : 0, // Slide right (desktop)
+      opacity: 1,
+      y: isDesktop ? 0 : 50,    // Slide up (mobile)
+      x: isDesktop ? -50 : 0,   // Slide right (desktop)
       scale: 0.95,
     },
     visible: {

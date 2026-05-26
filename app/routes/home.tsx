@@ -37,15 +37,12 @@ export default function Home() {
   }, [setNavVariant, setFooterVariant]);
 
   useEffect(() => {
-    if (window.sessionStorage.getItem(deliveryPopupStorageKey) === 'true') {
-      return;
-    }
-
+    if (window.sessionStorage.getItem(deliveryPopupStorageKey) === 'true') return;
     window.sessionStorage.setItem(deliveryPopupStorageKey, 'true');
 
     const timer = setTimeout(() => {
       setShowDelivery(true);
-    }, 2000);
+    }, 5000);
 
     return () => clearTimeout(timer);
   }, []);
