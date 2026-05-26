@@ -25,8 +25,7 @@ export default function menu() {
 
   useEffect(() => {
     setNavVariant('yellow');
-    setFooterVariant('menuPage');
-  }, [setNavVariant, setFooterVariant]);
+  }, [setNavVariant]);
 
   const formattedCategory = selectedCategoryParam
     .split('-')

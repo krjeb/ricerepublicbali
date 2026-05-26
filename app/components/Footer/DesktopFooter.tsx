@@ -31,7 +31,7 @@ const getFooterBackground = (footerVariant: string) => {
     case 'menuPage':
       return 'bg-[#fe6305]';
     default:
-      return 'bg-transparent';
+      return 'bg-[#f5f4f0]';
   }
 };
 

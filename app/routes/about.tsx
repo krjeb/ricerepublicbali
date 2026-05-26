@@ -17,8 +17,7 @@ export default function about() {
 
   useEffect(() => {
     setNavVariant('yellow');
-    setFooterVariant('orange');
-  }, [setNavVariant, setFooterVariant]);
+  }, [setNavVariant]);
 
   const h1Classes = cn(
     'font-lazydog text-rrb-yellow text-6xl leading-[1.15] tracking-tight',

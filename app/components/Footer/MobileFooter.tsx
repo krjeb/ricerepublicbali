@@ -80,7 +80,7 @@ const getFooterBackground = (footerVariant: string) => {
     case 'menuPage':
       return 'bg-[#fe6305]';
     default:
-      return 'bg-transparent';
+      return 'bg-[#f5f4f0]';
   }
 };
 
@@ -89,7 +89,7 @@ export function MobileFooter({ footerVariant = 'yellow' }: MobileFooterProps) {
 
   return (
     <footer
-      className={`${getFooterBackground(footerVariant)} w-full max-w-full overflow-x-clip px-2 pb-2 text-black`}
+      className={`${getFooterBackground(footerVariant)} w-full max-w-full overflow-x-clip px-2 pt-3 pb-2 text-black`}
     >
       <div key={pathname} className="mx-auto w-full max-w-full space-y-2">
         <div className="grid grid-cols-[1.02fr_1fr] gap-2">
