@@ -129,7 +129,7 @@ export function MobileNavbar({ variant = 'yellow' }: NavbarProps) {
           <div className="flex justify-center">
             <Link to="/" className="transition-transform active:scale-90">
               <Logo
-                className={`-my-12 h-56 w-auto ${LOGO_COLOR_CLASS[variant]}`}
+                className={`-my-12 h-48 w-auto ${LOGO_COLOR_CLASS[variant]}`}
                 role="img"
                 aria-label="Rice Republic Bali logo"
               />
