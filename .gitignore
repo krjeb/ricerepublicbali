@@ -1,7 +1,6 @@
 .DS_Store
 .env
 /node_modules/
-app/components/Blog/
 
 # React Router
 /.react-router/

@@ -28,6 +28,7 @@ export default function Home() {
       variant: 'yellow' | 'orange' | 'white' | 'menuPage'
     ) => void;
   }>();
+
   const [showDelivery, setShowDelivery] = useState(false);
   const deliveryPopupStorageKey = 'rice-republic-online-delivery-seen';
 
