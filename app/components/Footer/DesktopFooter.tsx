@@ -17,7 +17,13 @@ const SOCIAL_LINKS = [
 ];
 
 interface DesktopFooterProps {
-  footerVariant?: 'yellow' | 'orange' | 'white' | 'menuPage';
+  footerVariant?:
+    | 'yellow'
+    | 'orange'
+    | 'white'
+    | 'menuPage'
+    | 'aboutPage'
+    | 'galleryPage';
 }
 
 const getFooterBackground = (footerVariant: string) => {
@@ -30,6 +36,10 @@ const getFooterBackground = (footerVariant: string) => {
       return 'bg-bg-white';
     case 'menuPage':
       return 'bg-[#fe6305]';
+    case 'aboutPage':
+      return 'bg-rrb-white';
+    case 'galleryPage':
+      return 'bg-rrb-white';
     default:
       return 'bg-[#f5f4f0]';
   }

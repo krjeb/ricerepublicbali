@@ -66,7 +66,13 @@ const socialLinkVariants = {
 };
 
 interface MobileFooterProps {
-  footerVariant?: 'yellow' | 'orange' | 'white' | 'menuPage';
+  footerVariant?:
+    | 'yellow'
+    | 'orange'
+    | 'white'
+    | 'menuPage'
+    | 'aboutPage'
+    | 'galleryPage';
 }
 
 const getFooterBackground = (footerVariant: string) => {
@@ -79,6 +85,8 @@ const getFooterBackground = (footerVariant: string) => {
       return 'bg-rrb-orange';
     case 'menuPage':
       return 'bg-[#fe6305]';
+    case 'galleryPage':
+      return 'bg-rrb-white';
     default:
       return 'bg-[#f5f4f0]';
   }

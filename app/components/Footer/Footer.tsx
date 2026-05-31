@@ -2,7 +2,7 @@ import { MobileFooter } from './MobileFooter';
 import { DesktopFooter } from './DesktopFooter';
 
 interface FooterProps {
-  footerVariant?: 'yellow' | 'orange' | 'white' | 'menuPage';
+  footerVariant?: 'yellow' | 'orange' | 'white' | 'menuPage' | 'galleryPage';
 }
 
 export function Footer({ footerVariant = 'yellow' }: FooterProps) {

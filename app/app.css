@@ -133,6 +133,63 @@ body {
   }
 }
 
+/* Gallery hero gate animation (desktop) */
+@keyframes gallery-gate-left {
+  from {
+    transform: translateX(20vw);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes gallery-gate-right {
+  from {
+    transform: translateX(-20vw);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.gallery-gate-shell {
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.gallery-gate-left {
+  animation: gallery-gate-left 1.5s 0.15s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.gallery-gate-right {
+  animation: gallery-gate-right 1.5s 0.15s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.gallery-handle:hover ~ .gallery-gate-shell-left,
+.gallery-handle:focus-visible ~ .gallery-gate-shell-left {
+  transform: translateX(120px);
+}
+
+.gallery-handle:hover ~ .gallery-gate-shell-right,
+.gallery-handle:focus-visible ~ .gallery-gate-shell-right {
+  transform: translateX(-120px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-gate-shell {
+    transition: none;
+  }
+
+  .gallery-gate-left,
+  .gallery-gate-right {
+    animation: none;
+  }
+
+  .gallery-handle {
+    transition: none;
+  }
+}
+
 /* About page accordion overlay */
 @keyframes about-accordion-panel {
   0% {
