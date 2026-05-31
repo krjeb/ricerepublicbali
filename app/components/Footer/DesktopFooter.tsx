@@ -1,5 +1,6 @@
 import { Link } from 'react-router';
 import LogoYellow from '~/assets/images/branding/logo-monochrome.svg?react';
+import { DELIVERY_LINKS } from './deliveryLinks';
 
 const NAV_LINKS = [
   { name: 'Home', to: '/' },
@@ -12,8 +13,6 @@ const NAV_LINKS = [
 const SOCIAL_LINKS = [
   { name: 'Instagram', href: 'https://www.instagram.com/ricerepublicbali' },
   { name: 'TikTok', href: 'https://www.tiktok.com/@ricerepublicbali' },
-  { name: 'Gojek', href: 'gojek_link' },
-  { name: 'Grab', href: 'grab_link' },
 ];
 
 interface DesktopFooterProps {
@@ -134,22 +133,38 @@ export function DesktopFooter({
             <a
               key={link.name}
               href={link.href}
-              target={
-                link.name !== 'Gojek' && link.name !== 'Grab'
-                  ? '_blank'
-                  : undefined
-              }
-              rel={
-                link.name !== 'Gojek' && link.name !== 'Grab'
-                  ? 'noreferrer'
-                  : undefined
-              }
+              target="_blank"
+              rel="noreferrer"
               className={`${cardClass} transform-all flex h-20 items-center justify-center px-4 pb-1 filter-[drop-shadow(0_4px_0_black)] duration-300 hover:filter-[drop-shadow(0_0px_0_black)]`}
             >
               <span className="font-lazydog text-[36px] leading-none text-white uppercase [-webkit-text-stroke:4px_black] [paint-order:stroke_fill]">
                 {link.name}
               </span>
             </a>
+          ))}
+
+          {DELIVERY_LINKS.map((link) => (
+            <div
+              key={link.name}
+              className={`${cardClass} group transform-all relative flex h-20 items-center justify-center px-3 pb-1 filter-[drop-shadow(0_4px_0_black)] duration-300 hover:filter-[drop-shadow(0_0px_0_black)]`}
+            >
+              <span className="font-lazydog text-[36px] leading-none text-white uppercase transition-opacity duration-200 [-webkit-text-stroke:4px_black] [paint-order:stroke_fill] group-focus-within:opacity-0 group-hover:opacity-0">
+                {link.name}
+              </span>
+              <div className="pointer-events-none absolute inset-0 flex items-end justify-center gap-2 pb-3.5 opacity-0 transition-opacity duration-200 group-focus-within:opacity-100 group-hover:opacity-100">
+                {link.outlets.map((outlet) => (
+                  <a
+                    key={outlet.name}
+                    href={outlet.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="bg-rrb-orange font-lazydog pointer-events-auto rounded-xl border-2 border-black px-3 py-1 text-[18px] leading-none text-white uppercase shadow-[0_3px_0_black] [-webkit-text-stroke:3px_black] [paint-order:stroke_fill]"
+                  >
+                    {outlet.name}
+                  </a>
+                ))}
+              </div>
+            </div>
           ))}
         </div>
 

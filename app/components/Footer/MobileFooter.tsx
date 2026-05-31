@@ -1,5 +1,8 @@
+import { useState } from 'react';
 import { Link, useLocation } from 'react-router';
+import { X } from 'lucide-react';
 import { motion } from '~/lib/motion';
+import { DELIVERY_LINKS } from './deliveryLinks';
 
 const NAV_LINKS = [
   { label: 'Home', href: '/' },
@@ -12,8 +15,6 @@ const NAV_LINKS = [
 const SOCIAL_LINKS = [
   { label: 'Instagram', href: 'https://www.instagram.com/ricerepublicbali' },
   { label: 'TikTok', href: 'https://www.tiktok.com/@ricerepublicbali' },
-  { label: 'Gojek', href: 'https://www.tiktok.com/@ricerepublicbali' },
-  { label: 'Grab', href: 'https://www.tiktok.com/@ricerepublicbali' },
 ];
 
 const panelBaseClass =
@@ -94,6 +95,7 @@ const getFooterBackground = (footerVariant: string) => {
 
 export function MobileFooter({ footerVariant = 'yellow' }: MobileFooterProps) {
   const { pathname } = useLocation();
+  const [openDelivery, setOpenDelivery] = useState<string | null>(null);
 
   return (
     <footer
@@ -183,20 +185,12 @@ export function MobileFooter({ footerVariant = 'yellow' }: MobileFooterProps) {
           whileInView="visible"
           viewport={{ once: true, margin: '0px 0px -12% 0px' }}
         >
-          {SOCIAL_LINKS.map((link, index) => (
+          {SOCIAL_LINKS.map((link) => (
             <motion.a
               key={link.label}
               href={link.href}
-              target={
-                link.label !== 'Gojek' && link.label !== 'Grab'
-                  ? '_blank'
-                  : undefined
-              }
-              rel={
-                link.label !== 'Gojek' && link.label !== 'Grab'
-                  ? 'noreferrer'
-                  : undefined
-              }
+              target="_blank"
+              rel="noreferrer"
               className="bg-rrb-orange flex h-fit shrink-0 items-center justify-center rounded-2xl border-2 border-black text-center shadow-[0_4px_0_#212121]"
               variants={socialLinkVariants}
             >
@@ -205,6 +199,72 @@ export function MobileFooter({ footerVariant = 'yellow' }: MobileFooterProps) {
               </span>
             </motion.a>
           ))}
+
+          {DELIVERY_LINKS.map((link) => {
+            const isOpen = openDelivery === link.name;
+            const panelId = `mobile-delivery-${link.name.toLowerCase()}`;
+
+            return (
+              <motion.div
+                key={link.name}
+                className="relative"
+                variants={socialLinkVariants}
+              >
+                <button
+                  type="button"
+                  onClick={() =>
+                    setOpenDelivery((current) =>
+                      current === link.name ? null : link.name
+                    )
+                  }
+                  aria-expanded={isOpen}
+                  aria-controls={panelId}
+                  className="bg-rrb-orange relative flex h-fit items-center justify-center rounded-2xl border-2 border-black text-center shadow-[0_4px_0_#212121]"
+                >
+                  <span
+                    className={`font-lazydog px-2 pt-4 pb-2 text-[20.2px] leading-none tracking-[0.02em] text-white uppercase transition-opacity duration-200 [-webkit-text-stroke:3px_black] [paint-order:stroke_fill] ${
+                      isOpen ? 'opacity-0' : 'opacity-100'
+                    }`}
+                  >
+                    {link.name}
+                  </span>
+                  {isOpen ? (
+                    <span className="pointer-events-none absolute inset-0 flex items-center justify-center">
+                      <X
+                        aria-hidden="true"
+                        size={22}
+                        strokeWidth={3}
+                        className="text-white"
+                      />
+                    </span>
+                  ) : null}
+                </button>
+
+                <div
+                  id={panelId}
+                  className={`pointer-events-none absolute bottom-full left-1/2 z-10 flex -translate-x-1/2 flex-col items-center justify-center gap-2 pb-2 transition-opacity duration-200 ${
+                    isOpen ? 'opacity-100' : 'opacity-0'
+                  }`}
+                >
+                  {link.outlets.map((outlet) => (
+                    <a
+                      key={outlet.name}
+                      href={outlet.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      tabIndex={isOpen ? 0 : -1}
+                      aria-hidden={!isOpen}
+                      className={`bg-rrb-orange font-lazydog rounded-2xl border-2 border-black px-2 pt-4 pb-2 text-[16px] leading-none tracking-[0.02em] text-white uppercase shadow-[0_4px_0_#212121] [-webkit-text-stroke:3px_black] [paint-order:stroke_fill] ${
+                        isOpen ? 'pointer-events-auto' : 'pointer-events-none'
+                      }`}
+                    >
+                      {outlet.name}
+                    </a>
+                  ))}
+                </div>
+              </motion.div>
+            );
+          })}
         </motion.div>
 
         <div className="flex items-center justify-center gap-2 pt-1 pb-1 text-black">
