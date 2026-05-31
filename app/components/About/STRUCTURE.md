@@ -1,5 +1,5 @@
 components/
 └── About/              
-    ├── DesktopAbout.tsx     # Desktop about
+    ├── DesktopAbout.tsx
     ├── index.ts             # For easy exports
-    └── MobileAbout.tsx      # Mobile about
+    └── MobileAbout.tsx

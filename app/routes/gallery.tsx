@@ -8,11 +8,8 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function gallery() {
-  const { setNavVariant, setFooterVariant } = useOutletContext<{
+  const { setNavVariant } = useOutletContext<{
     setNavVariant: (variant: 'yellow' | 'orange' | 'white') => void;
-    setFooterVariant: (
-      variant: 'yellow' | 'orange' | 'white' | 'menuPage'
-    ) => void;
   }>();
 
   useEffect(() => {

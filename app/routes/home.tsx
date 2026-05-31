@@ -22,12 +22,13 @@ export async function action(args: Parameters<typeof handleContactAction>[0]) {
 }
 
 export default function Home() {
-  const { setNavVariant, setFooterVariant } = useOutletContext<{
+  const { setNavVariant } = useOutletContext<{
     setNavVariant: (variant: 'yellow' | 'orange' | 'white') => void;
-    setFooterVariant: (
-      variant: 'yellow' | 'orange' | 'white' | 'menuPage'
-    ) => void;
   }>();
+
+  useEffect(() => {
+    setNavVariant('yellow');
+  }, [setNavVariant]);
 
   const [showDelivery, setShowDelivery] = useState(false);
   const deliveryPopupStorageKey = 'rice-republic-online-delivery-seen';
