@@ -152,11 +152,11 @@ export function MobileFooter({ footerVariant = 'yellow' }: MobileFooterProps) {
               viewport={{ once: true, margin: '0px 0px -12% 0px' }}
             >
               <div className="flex grow flex-col items-center justify-center gap-1 px-2">
-                <p className="font-lazydog text-[14px] leading-none tracking-[0.03em] text-black uppercase">
-                  None.
+                <p className="font-lazydog text-[11px] leading-none tracking-[0.03em] text-black uppercase">
+                  Canggu: 24/7
                 </p>
-                <p className="font-lazydog text-[14px] leading-none tracking-[0.03em] text-black uppercase">
-                  24/7.
+                <p className="font-lazydog text-[11px] leading-none tracking-[0.03em] text-black uppercase">
+                  Umalas: 2 p.m. - midnight
                 </p>
               </div>
               <div className="bg-rrb-orange mt-auto rounded-[14px] px-3 pt-3 pb-2 shadow-[0_-4px_0_black]">

@@ -105,10 +105,10 @@ export function DesktopFooter({
           >
             <div className="flex grow flex-col items-center justify-center">
               <p className="font-lazydog text-[16px] leading-none tracking-[0.03em] text-black uppercase">
-                None.
+                Canggu: 24/7
               </p>
               <p className="font-lazydog text-[16px] leading-none tracking-[0.03em] text-black uppercase">
-                24/7.
+                Umalas: 2 p.m. - midnight
               </p>
             </div>
             <div className="mt-auto rounded-2xl bg-[#fe6305] px-2 py-2 shadow-[0_-5px_0_black]">
