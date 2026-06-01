@@ -12,12 +12,9 @@ export function meta({}: Route.MetaArgs) {
   return [{ title: 'Menu | Rice Republic Bali' }];
 }
 
-export default function menu() {
-  const { setNavVariant, setFooterVariant } = useOutletContext<{
+export default function Menu() {
+  const { setNavVariant } = useOutletContext<{
     setNavVariant: (variant: 'yellow' | 'orange' | 'white') => void;
-    setFooterVariant: (
-      variant: 'yellow' | 'orange' | 'white' | 'menuPage'
-    ) => void;
   }>();
   const [searchParams] = useSearchParams();
   const selectedCategoryParam = searchParams.get('category') || 'Recommended';

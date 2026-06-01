@@ -124,7 +124,7 @@ export function MobileGallery() {
         <button
           type="button"
           onClick={() => handleOpenPopup(0)}
-          className="bg-rrb-white h-65 block w-full overflow-hidden border-2 border-black shadow-[4px_4px_0_var(--color-rrb-orange),4px_4px_0_2px_var(--color-black)]"
+          className="bg-rrb-white block h-65 w-full overflow-hidden border-2 border-black shadow-[4px_4px_0_var(--color-rrb-orange),4px_4px_0_2px_var(--color-black)]"
           aria-label={featureImage[0].alt}
         >
           <img
@@ -153,7 +153,7 @@ export function MobileGallery() {
         <button
           type="button"
           onClick={() => handleOpenPopup(5)}
-          className="bg-rrb-white h-65 block w-full overflow-hidden border-2 border-black shadow-[4px_4px_0_var(--color-rrb-orange),4px_4px_0_2px_var(--color-black)]"
+          className="bg-rrb-white block h-65 w-full overflow-hidden border-2 border-black shadow-[4px_4px_0_var(--color-rrb-orange),4px_4px_0_2px_var(--color-black)]"
           aria-label={featureImage[1].alt}
         >
           <img

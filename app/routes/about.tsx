@@ -7,7 +7,7 @@ export function meta({}: Route.MetaArgs) {
   return [{ title: 'About | Rice Republic Bali' }];
 }
 
-export default function about() {
+export default function About() {
   const { setNavVariant } = useOutletContext<{
     setNavVariant: (variant: 'yellow' | 'orange' | 'white') => void;
   }>();

@@ -98,7 +98,8 @@ interface NavbarProps {
 
 export function MobileNavbar({ variant = 'yellow' }: NavbarProps) {
   const [isOpen, setIsOpen] = useState(false);
-  const Logo = LOGO_COMPONENT[variant];
+  const effectiveVariant = isOpen ? 'yellow' : variant;
+  const Logo = LOGO_COMPONENT[effectiveVariant];
 
   // Scroll-lock logic
   useEffect(() => {
@@ -129,7 +130,7 @@ export function MobileNavbar({ variant = 'yellow' }: NavbarProps) {
           <div className="flex justify-center">
             <Link to="/" className="transition-transform active:scale-90">
               <Logo
-                className={`-my-12 h-48 w-auto ${LOGO_COLOR_CLASS[variant]}`}
+                className={`-my-12 h-48 w-auto ${LOGO_COLOR_CLASS[effectiveVariant]}`}
                 role="img"
                 aria-label="Rice Republic Bali logo"
               />
@@ -140,7 +141,7 @@ export function MobileNavbar({ variant = 'yellow' }: NavbarProps) {
           <div className="flex justify-end pr-[35%]">
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className={`${COLOR_MAP[variant]} transition-colors duration-300`}
+              className={`${COLOR_MAP[effectiveVariant]} transition-colors duration-300`}
               aria-label={isOpen ? 'Close menu' : 'Open menu'}
             >
               <div className="relative flex items-center justify-center">
