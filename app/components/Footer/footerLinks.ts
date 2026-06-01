@@ -1,3 +1,8 @@
+export const SOCIAL_LINKS = [
+  { name: 'Instagram', href: 'https://www.instagram.com/ricerepublicbali' },
+  { name: 'TikTok', href: 'https://www.tiktok.com/@ricerepublicbali' },
+];
+
 export const DELIVERY_LINKS = [
   {
     name: 'Gojek',

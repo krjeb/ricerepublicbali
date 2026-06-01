@@ -1,6 +1,7 @@
 import { Link } from 'react-router';
 import LogoYellow from '~/assets/images/branding/logo-monochrome.svg?react';
-import { DELIVERY_LINKS } from './deliveryLinks';
+import { DELIVERY_LINKS, SOCIAL_LINKS } from './footerLinks';
+import { getFooterBackground, type FooterVariant } from './footerBackground';
 
 const NAV_LINKS = [
   { name: 'Home', to: '/' },
@@ -10,39 +11,9 @@ const NAV_LINKS = [
   { name: 'Blog', to: '/blog' },
 ];
 
-const SOCIAL_LINKS = [
-  { name: 'Instagram', href: 'https://www.instagram.com/ricerepublicbali' },
-  { name: 'TikTok', href: 'https://www.tiktok.com/@ricerepublicbali' },
-];
-
 interface DesktopFooterProps {
-  footerVariant?:
-    | 'yellow'
-    | 'orange'
-    | 'white'
-    | 'menuPage'
-    | 'aboutPage'
-    | 'galleryPage';
+  footerVariant?: FooterVariant;
 }
-
-const getFooterBackground = (footerVariant: string) => {
-  switch (footerVariant) {
-    case 'yellow':
-      return 'bg-bg-white';
-    case 'orange':
-      return 'bg-rrb-orange';
-    case 'white':
-      return 'bg-bg-white';
-    case 'menuPage':
-      return 'bg-[#fe6305]';
-    case 'aboutPage':
-      return 'bg-rrb-white';
-    case 'galleryPage':
-      return 'bg-rrb-white';
-    default:
-      return 'bg-[#f5f4f0]';
-  }
-};
 
 const cardClass = 'rounded-2xl border-2 border-black bg-[#fe6305]';
 
@@ -50,7 +21,9 @@ export function DesktopFooter({
   footerVariant = 'yellow',
 }: DesktopFooterProps) {
   return (
-    <footer className={`${getFooterBackground(footerVariant)} p-3 text-black`}>
+    <footer
+      className={`${getFooterBackground(footerVariant, 'desktop')} p-3 text-black`}
+    >
       <div className="-mb-2 grid w-max grid-cols-[22.5rem_22.5rem_12rem_17rem_17rem] gap-3 pt-1">
         <section
           className={`${cardClass} flex h-50 items-center justify-center px-8`}

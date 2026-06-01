@@ -2,7 +2,8 @@ import { useState } from 'react';
 import { Link, useLocation } from 'react-router';
 import { X } from 'lucide-react';
 import { motion } from '~/lib/motion';
-import { DELIVERY_LINKS } from './deliveryLinks';
+import { DELIVERY_LINKS, SOCIAL_LINKS } from './footerLinks';
+import { getFooterBackground, type FooterVariant } from './footerBackground';
 
 const NAV_LINKS = [
   { label: 'Home', href: '/' },
@@ -10,11 +11,6 @@ const NAV_LINKS = [
   { label: 'Gallery', href: '/gallery' },
   { label: 'About', href: '/about' },
   { label: 'Blog', href: '/blog' },
-];
-
-const SOCIAL_LINKS = [
-  { label: 'Instagram', href: 'https://www.instagram.com/ricerepublicbali' },
-  { label: 'TikTok', href: 'https://www.tiktok.com/@ricerepublicbali' },
 ];
 
 const panelBaseClass =
@@ -67,31 +63,8 @@ const socialLinkVariants = {
 };
 
 interface MobileFooterProps {
-  footerVariant?:
-    | 'yellow'
-    | 'orange'
-    | 'white'
-    | 'menuPage'
-    | 'aboutPage'
-    | 'galleryPage';
+  footerVariant?: FooterVariant;
 }
-
-const getFooterBackground = (footerVariant: string) => {
-  switch (footerVariant) {
-    case 'yellow':
-      return 'bg-bg-white';
-    case 'orange':
-      return 'bg-rrb-orange';
-    case 'white':
-      return 'bg-rrb-orange';
-    case 'menuPage':
-      return 'bg-[#fe6305]';
-    case 'galleryPage':
-      return 'bg-rrb-white';
-    default:
-      return 'bg-[#f5f4f0]';
-  }
-};
 
 export function MobileFooter({ footerVariant = 'yellow' }: MobileFooterProps) {
   const { pathname } = useLocation();
@@ -99,7 +72,7 @@ export function MobileFooter({ footerVariant = 'yellow' }: MobileFooterProps) {
 
   return (
     <footer
-      className={`${getFooterBackground(footerVariant)} w-full max-w-full overflow-x-clip px-2 pt-3 pb-2 text-black`}
+      className={`${getFooterBackground(footerVariant, 'mobile')} w-full max-w-full overflow-x-clip px-2 pt-3 pb-2 text-black`}
     >
       <div key={pathname} className="mx-auto w-full max-w-full space-y-2">
         <div className="grid grid-cols-[1.02fr_1fr] gap-2">
@@ -187,7 +160,7 @@ export function MobileFooter({ footerVariant = 'yellow' }: MobileFooterProps) {
         >
           {SOCIAL_LINKS.map((link) => (
             <motion.a
-              key={link.label}
+              key={link.name}
               href={link.href}
               target="_blank"
               rel="noreferrer"
@@ -195,7 +168,7 @@ export function MobileFooter({ footerVariant = 'yellow' }: MobileFooterProps) {
               variants={socialLinkVariants}
             >
               <span className="font-lazydog px-2 pt-4 pb-2 text-[20.2px] leading-none tracking-[0.02em] text-white uppercase [-webkit-text-stroke:3px_black] [paint-order:stroke_fill]">
-                {link.label}
+                {link.name}
               </span>
             </motion.a>
           ))}
