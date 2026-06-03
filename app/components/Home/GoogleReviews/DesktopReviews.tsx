@@ -185,7 +185,7 @@ const GoogleBadge = () => {
           </div>
 
           {/* CENTER LOGO */}
-          <div className="relative flex h-24 w-24 items-center justify-center rounded-full pb-1 pl-1 transition-transform duration-300">
+          <div className="relative flex h-28 w-28 rotate-3 items-center justify-center rounded-full pb-1 pl-1 transition-transform duration-300">
             <img
               src="/google.svg"
               alt="Google Logo"

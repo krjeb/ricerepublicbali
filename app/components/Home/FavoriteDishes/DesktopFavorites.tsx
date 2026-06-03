@@ -53,10 +53,7 @@ export const DesktopFavorites = () => {
               <h4
                 className={cn(
                   'font-inter font-black tracking-tight uppercase transition-colors group-hover:text-black',
-                  dish.topName == 'Republic' &&
-                    dish.bottomName == 'Fried Noodles'
-                    ? 'py-[2.2px] text-[18px]'
-                    : 'text-[21px]'
+                  'text-[clamp(0.65rem,1.15vw,1.2rem)] whitespace-nowrap'
                 )}
               >
                 {dish.topName} {dish.bottomName}

@@ -5,6 +5,7 @@ import { cn } from '../../lib/utils';
 import { QuickMenu } from './QuickMenu';
 import { motion, type Variants } from '~/lib/motion';
 import heroVideo from '~/assets/images/background/hero-video.mp4';
+import heroVideoOptimized from '~/assets/images/background/hero-video-optimized.mp4';
 import heroLeft from '~/assets/images/background/hero-left.jpg';
 import heroCenter from '~/assets/images/background/hero-center.jpeg';
 import heroRight from '~/assets/images/background/hero-right.jpeg';
@@ -66,6 +67,7 @@ export function Hero() {
           playsInline
           className="absolute inset-0 z-0 h-full w-full object-cover"
         >
+          <source src={heroVideoOptimized} type="video/webm" />
           <source src={heroVideo} type="video/mp4" />
           Your browser does not support the video tag.
         </video>

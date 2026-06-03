@@ -111,7 +111,7 @@ export const Icons = ({ item, className }: IconsProps) => {
             aria-label={`Show ${config.label} icon label`}
           >
             {activeLabel === config.label && (
-              <span className="font-lazydog text-rrb-white absolute top-0 right-4 z-20 -translate-y-1/2 rounded-full border-2 border-black bg-[#fe6305] px-2 pt-2 pb-1.5 text-[12px] leading-tight whitespace-nowrap drop-shadow-[-2px_0px_black] md:pt-1 md:pb-1.5">
+              <span className="font-lazydog text-rrb-white absolute top-0 right-4 z-20 -translate-y-1/2 rounded-full border-2 border-black bg-[#fe6305] px-2 pt-2 pb-1 text-[12px] leading-tight whitespace-nowrap drop-shadow-[-2px_0px_black] md:pt-1 md:pb-1.5">
                 {config.label.toUpperCase()}
               </span>
             )}

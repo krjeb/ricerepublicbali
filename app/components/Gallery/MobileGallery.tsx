@@ -66,7 +66,7 @@ const secondaryImages = [
   {
     src: galleryEighteen,
     alt: 'Rice Republic exterior at dusk with string lights',
-    imgClassName: '',
+    imgClassName: 'object-[50%_10%]',
   },
 ];
 

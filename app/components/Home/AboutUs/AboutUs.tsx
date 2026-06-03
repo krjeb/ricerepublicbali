@@ -18,15 +18,16 @@ function AboutUsMobile() {
     <section className="bg-bg-white px-6 py-20 text-center md:hidden">
       <div className="mx-auto">
         {/* HEADING 1: Best Fried Rice in Bali */}
-        <h2 className="font-lazydog mb-0 text-[clamp(28px,8vw,36px)] leading-[0.85] tracking-tight text-black uppercase">
+        <h2 className="font-lazydog mb-0 text-[clamp(28px,8vw,36px)] leading-[0.25] tracking-tight text-black uppercase">
           Best Fried Rice in Bali
         </h2>
 
         {/* HEADING 2: Since 2023 */}
         <div className="relative mb-10 flex justify-center">
           <span
-            className="font-inter text-5xl font-black tracking-wider uppercase"
+            className="font-inter font-black tracking-wider uppercase"
             style={{
+              fontSize: 'clamp(40px,12vw,60px)',
               WebkitTextStroke: '2px var(--color-black)',
               filter: `drop-shadow(0px 2px 0px var(--color-black))`,
             }}
@@ -34,7 +35,7 @@ function AboutUsMobile() {
             Since 2023
           </span>
           <span
-            className="font-inter text-rrb-orange absolute text-5xl font-black tracking-wider uppercase"
+            className="font-inter text-rrb-orange absolute text-[clamp(40px,12vw,60px)] font-black tracking-wider uppercase"
             aria-hidden="true"
           >
             Since 2023
@@ -42,7 +43,7 @@ function AboutUsMobile() {
         </div>
 
         {/* BODY TEXT */}
-        <div className="font-inter space-y-6 text-left text-[18px] leading-snug font-semibold text-black">
+        <div className="font-inter space-y-6 text-left text-[clamp(15px,4.5vw,18px)] leading-snug font-semibold text-black">
           <p>
             FRIED RICE, DONE RIGHT—and always since 2023. Rice Republic Bali
             brings cult favorite flavors like Republic fried rice (yes, it’s a

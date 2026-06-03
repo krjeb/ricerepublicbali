@@ -100,7 +100,7 @@ export const menuData: MenuItem[] = [
     topName      : "Yangzhou",
     bottomName   : "Fried Rice",
     img          : yangzhouFriedRice,
-    translateX   : "6px",
+    translateX   : "2px",
     translateY   : "0px",
     description  : "Eggs are scrambled directly into the fried rice",
     variants     : [
@@ -161,7 +161,7 @@ export const menuData: MenuItem[] = [
     topName      : "Pork",
     bottomName   : "Pad Thai",
     img          : porkPadThai,
-    translateX   : "-2px",
+    translateX   : "0px",
     translateY   : "0px",
     description  : "Eggs, beansprouts, protein of your choice, lime, ground peanuts, and chili flakes on the side",
     variants     : [
@@ -454,7 +454,7 @@ export const menuData: MenuItem[] = [
     topName      : "Yangzhou",
     bottomName   : "Fried Rice",
     img          : yangzhouFriedRice,
-    translateX   : "1.5px",
+    translateX   : "2px",
     translateY   : "0px",
     description  : "Eggs are scrambled directly into the fried rice",
     variants     : [
