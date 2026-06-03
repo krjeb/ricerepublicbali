@@ -56,21 +56,25 @@ export const OnlineDelivery = ({ onClose }: Props) => {
             <picture>
               <source srcSet="/gojek.webp" type="image/webp" />
               <img
-                src="/gojek.png"
+                src="/gojek.webp"
                 className="mt-0.5 -ml-2 h-10 w-10 object-contain"
                 alt="Gojek"
                 width={40}
                 height={40}
+                loading="lazy"
+                decoding="async"
               />
             </picture>
             <picture>
               <source srcSet="/grab.webp" type="image/webp" />
               <img
-                src="/grab.png"
+                src="/grab.webp"
                 className="ml-1 h-8 w-20 object-contain"
                 alt="Grab"
                 width={80}
                 height={32}
+                loading="lazy"
+                decoding="async"
               />
             </picture>
           </div>
@@ -83,7 +87,7 @@ export const OnlineDelivery = ({ onClose }: Props) => {
             <picture>
               <source srcSet="/delivery.webp" type="image/webp" />
               <img
-                src="/delivery.png"
+                src="/delivery.webp"
                 className="h-full w-full scale-136 object-cover"
                 alt="Canggu"
                 width={192}
@@ -134,7 +138,7 @@ export const OnlineDelivery = ({ onClose }: Props) => {
             <picture>
               <source srcSet="/delivery.webp" type="image/webp" />
               <img
-                src="/delivery.png"
+                src="/delivery.webp"
                 className="h-full w-full object-cover"
                 alt="Umalas"
                 width={192}

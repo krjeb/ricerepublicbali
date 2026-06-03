@@ -3,9 +3,9 @@ import { useFetcher } from 'react-router';
 import { cn } from '~/lib/utils';
 import { ContactFormBody } from './ContactFormBody';
 
-import imgSrc1 from '../../../assets/images/background/desktop-contact-1.jpg';
-import imgSrc2 from '../../../assets/images/background/desktop-contact-2.jpg';
-import imgSrc3 from '../../../assets/images/background/desktop-contact-3.jpg';
+import imgSrc1 from '../../../assets/images/background/desktop-contact-1.webp';
+import imgSrc2 from '../../../assets/images/background/desktop-contact-2.webp';
+import imgSrc3 from '../../../assets/images/background/desktop-contact-3.webp';
 
 const IMAGE_SOURCES = [imgSrc1, imgSrc2, imgSrc3];
 

@@ -60,7 +60,7 @@ export function DesktopAbout() {
         <div className="col-start-3 row-start-2 -mt-8 mb-8 -ml-151 grid grid-cols-2 gap-5">
           <div className="overflow flex aspect-4/3 items-center justify-center border-3 border-r-10 border-[#000000]">
             <img
-              src="/about-1.jpg"
+              src="/about-1.webp"
               alt="Rice Republic kitchen scene"
               className="h-100 w-full object-cover object-[0%_52%]"
             />
@@ -69,7 +69,7 @@ export function DesktopAbout() {
             <div className="flex aspect-4/3 h-85 items-start justify-start overflow-hidden border-3 border-r-10 border-[#000000]">
               <div className="flex h-full w-full items-center justify-center">
                 <img
-                  src="/about-2.jpg"
+                  src="/about-2.webp"
                   alt="Rice Republic team portrait"
                   className="h-full w-full object-cover"
                 />

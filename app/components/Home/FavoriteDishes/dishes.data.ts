@@ -1,8 +1,8 @@
 import republicFriedRice from "~/assets/images/dishes/fried-rice/republic-fried-rice.webp";
-import chickenPadThai from "~/assets/images/dishes/pad-thai/chicken-pad-thai.png";
-import republicFriedNoodles from "~/assets/images/dishes/noodles/republic-fried-noodles.png";
-import wagyuFriedRice from "~/assets/images/dishes/fried-rice/wagyu-fried-rice.png";
-import yangzhouFriedRice from "~/assets/images/dishes/fried-rice/yangzhou-fried-rice.png";
+import chickenPadThai from "~/assets/images/dishes/pad-thai/chicken-pad-thai.webp";
+import republicFriedNoodles from "~/assets/images/dishes/noodles/republic-fried-noodles.webp";
+import wagyuFriedRice from "~/assets/images/dishes/fried-rice/wagyu-fried-rice.webp";
+import yangzhouFriedRice from "~/assets/images/dishes/fried-rice/yangzhou-fried-rice.webp";
 
 export interface Dish {
   id        : number;

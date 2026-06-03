@@ -51,7 +51,7 @@ export function MobileAbout() {
 
             <div className="aspect-square w-[82.5dvw] overflow-hidden border-3 border-[#000000] shadow-[6px_0_0_#000000]">
               <img
-                src="/about-1.jpg"
+                src="/about-1.webp"
                 alt="Rice Republic storefront"
                 className="h-full w-full object-cover"
               />
