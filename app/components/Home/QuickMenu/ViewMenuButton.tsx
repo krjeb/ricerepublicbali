@@ -134,17 +134,30 @@ export function ViewMenuButton({
             <span className="uppercase filter-[drop-shadow(0px_2px_0px_black)]">
               Menu
             </span>
-            <ChevronDown
-              size={38}
-              strokeWidth={2.5}
-              strokeLinecap="square"
-              strokeLinejoin="miter"
-              className={cn(
-                'overflow-visible pt-2 transition-colors duration-200',
-                'filter-[drop-shadow(1.5px_1.5px_0_black)_drop-shadow(-1.5px_-1.5px_0_black)_drop-shadow(1.5px_-1.5px_0_black)_drop-shadow(-1.5px_1.5px_0_black)]',
-                isOpen ? 'text-rrb-yellow' : 'text-white'
-              )}
-            />
+            <span
+              className="relative inline-flex items-center justify-center pt-1.5"
+              style={{ transform: 'scaleX(0.98)' }}
+            >
+              {/* Border layer */}
+              <ChevronDown
+                size={34}
+                strokeWidth={5.5}
+                strokeLinecap="square"
+                strokeLinejoin="miter"
+                className="absolute text-black"
+              />
+              {/* Foreground layer */}
+              <ChevronDown
+                size={34}
+                strokeWidth={2.5}
+                strokeLinecap="square"
+                strokeLinejoin="miter"
+                className={cn(
+                  'relative transition-colors duration-200',
+                  isOpen ? 'text-rrb-yellow' : 'text-white'
+                )}
+              />
+            </span>
           </motion.button>
         </Link>
       </div>
