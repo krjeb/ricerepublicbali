@@ -24,9 +24,9 @@ export function DesktopFooter({
     <footer
       className={`${getFooterBackground(footerVariant, 'desktop')} p-3 text-black`}
     >
-      <div className="-mb-2 grid w-max grid-cols-[22.5rem_22.5rem_12rem_17rem_17rem] gap-3 pt-1">
+      <div className="grid h-fit w-full grid-cols-[minmax(0,2fr)_minmax(0,2fr)_minmax(0,1fr)_minmax(0,1.5fr)_minmax(0,1.5fr)] grid-rows-[12.5rem_auto] gap-3 pt-1">
         <section
-          className={`${cardClass} flex h-50 items-center justify-center px-8`}
+          className={`${cardClass} row-start-1 flex items-center justify-center px-8`}
         >
           <LogoYellow
             className="-mx-20 -mb-4 h-86 w-auto text-[#ffee06]"
@@ -36,7 +36,7 @@ export function DesktopFooter({
         </section>
 
         <section
-          className={`${cardClass} flex h-50 items-center justify-center pb-3 text-center`}
+          className={`${cardClass} row-start-1 flex items-center justify-center pb-3 text-center`}
         >
           <h2 className="font-lazydog text-rrb-yellow text-[56px] leading-[1.2] tracking-tight uppercase filter-[drop-shadow(-2px_6px_0_black)] [-webkit-text-stroke:4px_black] [paint-order:stroke_fill]">
             Fried Rice
@@ -47,7 +47,7 @@ export function DesktopFooter({
 
         <nav
           aria-label="Desktop footer navigation"
-          className={`${cardClass} flex h-71.5 items-center justify-center px-8`}
+          className={`${cardClass} row-span-2 flex h-70 items-center justify-center px-8`}
         >
           <ul className="space-y-2 text-center">
             {NAV_LINKS.map((link) => (
@@ -63,9 +63,9 @@ export function DesktopFooter({
           </ul>
         </nav>
 
-        <div className="flex h-71.5 flex-col gap-3">
+        <div className="row-span-2 flex flex-col gap-3">
           <section
-            className={`${cardClass} flex h-50 flex-col overflow-hidden text-center`}
+            className={`${cardClass} flex h-34 flex-col overflow-hidden text-center`}
           >
             <div className="flex grow flex-col items-center justify-center px-2">
               <p className="font-lazydog text-[16px] leading-none tracking-[0.03em] text-black uppercase">
@@ -83,7 +83,7 @@ export function DesktopFooter({
           </section>
 
           <section
-            className={`${cardClass} flex h-44.25 flex-col overflow-hidden text-center`}
+            className={`${cardClass} flex h-33 flex-col overflow-hidden text-center`}
           >
             <div className="flex grow flex-col items-center justify-center">
               <p className="font-lazydog text-[16px] leading-none tracking-[0.03em] text-black uppercase">
@@ -101,14 +101,14 @@ export function DesktopFooter({
           </section>
         </div>
 
-        <div className="flex h-70.5 w-66 flex-col gap-3">
+        <div className="row-span-2 flex flex-col gap-3">
           {SOCIAL_LINKS.map((link) => (
             <a
               key={link.name}
               href={link.href}
               target="_blank"
               rel="noreferrer"
-              className={`${cardClass} transform-all flex h-20 items-center justify-center px-4 pb-1 filter-[drop-shadow(0_4px_0_black)] duration-300 hover:filter-[drop-shadow(0_0px_0_black)]`}
+              className={`${cardClass} transform-all flex min-h-15 items-center justify-center px-4 pb-1 filter-[drop-shadow(0_4px_0_black)] duration-300 hover:filter-[drop-shadow(0_0px_0_black)]`}
             >
               <span className="font-lazydog text-[36px] leading-none text-white uppercase [-webkit-text-stroke:4px_black] [paint-order:stroke_fill]">
                 {link.name}
@@ -119,7 +119,7 @@ export function DesktopFooter({
           {DELIVERY_LINKS.map((link) => (
             <div
               key={link.name}
-              className={`${cardClass} group transform-all relative flex h-20 items-center justify-center px-3 pb-1 filter-[drop-shadow(0_4px_0_black)] duration-300 hover:filter-[drop-shadow(0_0px_0_black)]`}
+              className={`${cardClass} group transform-all relative flex min-h-15 items-center justify-center px-3 pb-1 filter-[drop-shadow(0_4px_0_black)] duration-300 hover:filter-[drop-shadow(0_0px_0_black)]`}
             >
               <span className="font-lazydog text-[36px] leading-none text-white uppercase transition-opacity duration-200 [-webkit-text-stroke:4px_black] [paint-order:stroke_fill] group-focus-within:opacity-0 group-hover:opacity-0">
                 {link.name}
@@ -142,7 +142,7 @@ export function DesktopFooter({
         </div>
 
         <section
-          className={`${cardClass} col-span-2 -mt-21 flex h-18 items-center justify-center gap-3`}
+          className={`${cardClass} col-span-2 flex h-17 items-center justify-center gap-3`}
           aria-label="Copyright"
         >
           <span className="font-lazydog flex h-10 w-10 items-center justify-center rounded-full border-3 border-black pr-px pb-1 text-[28px] leading-none">

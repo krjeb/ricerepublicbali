@@ -214,7 +214,7 @@ export const DesktopReviews = () => {
       </div>
 
       {/* CARDS CONTAINER */}
-      <div className="relative mx-auto">
+      <div className="relative mx-auto h-180 w-full max-w-335 px-22.5">
         {/* Location Badges */}
         <LocationBadge
           location="Rice Republic Canggu"

@@ -10,6 +10,7 @@ import imgSrc3 from '../../../assets/images/background/desktop-contact-3.webp';
 const IMAGE_SOURCES = [imgSrc1, imgSrc2, imgSrc3];
 
 const ROTATION_INTERVAL_MS = 6000;
+const FORM_ID = 'desktop-contact-form';
 
 export function DesktopContact() {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -95,11 +96,22 @@ export function DesktopContact() {
 
           <ContactFormBody
             fetcher={fetcher}
-            submitWrapClassName="-mr-13 -mt-6.5 -mb-10"
-            submitButtonClassName="text-[68px] font-bold"
+            formId={FORM_ID}
             borderClassName="border-2 mt-2"
             innerBorderClassName="border-2"
           />
+
+          <button
+            type="submit"
+            form={FORM_ID}
+            disabled={fetcher.state !== 'idle'}
+            className={cn(
+              'font-inter absolute -right-1 bottom-0 -mt-[0.12em] -mb-[0.17em] block overflow-hidden bg-red-500/0 text-[68px] leading-none font-bold tracking-wide transition-all disabled:cursor-not-allowed disabled:opacity-60',
+              'hover:text-rrb-yellow text-black [-webkit-text-stroke:2px_#212121] hover:[-webkit-text-stroke:1.5px_#212121]'
+            )}
+          >
+            {fetcher.state !== 'idle' ? 'SENDING...' : 'SUBMIT'}
+          </button>
         </div>
       </div>
     </section>
