@@ -21,43 +21,39 @@ export function DesktopAbout() {
           </span>
         </div>
 
-        <div className="col-start-2 row-start-2 -mt-28 -ml-124 flex items-start justify-start">
+        <div className="col-start-2 row-start-2 -mt-14 -ml-124 flex items-start justify-start">
           <span className="font-inter rotate-90 text-[160px] font-extrabold uppercase filter-[drop-shadow(0px_4px_0px_black)] [-webkit-text-stroke:4px_black] [paint-order:stroke_fill]">
             ABOUT
           </span>
         </div>
 
         <div className="col-start-3 row-start-1 mt-3 -ml-187 flex flex-col gap-5 text-[18px] leading-snug font-medium">
+          {/* prettier-ignore */}
           <p>
-            We lit the wok-stoves in 2023, and we haven’t stopped since—whether
-            it's midnight hunger pangs or dawn-day delights, we’re <br />
-            serving hot, hearty bowls in Canggu (Padang Linjong) and Umalas
-            (Dukuh Indah).
+            Rice Republic started with a very normal problem: being hungry when everything good was closed.
           </p>
+          {/* prettier-ignore */}
           <p>
-            From ultra-spicy fried rice to cult-status wagyu fried rice
-            (yeah—that's legendary), each bowl is customizable because bland is
-            not <br /> allowed here. Want extra spice, double chicken, or
-            jumbo-sized rice? Done deal.
+            We didn't set out to operate 24/7, but we've always stayed open late because we know that when the cravings hit, <br />
+            they hit hard. And that's always been what we're about: serving something simple, fresh off the wok, and satisfying.
           </p>
-          <p className="mt-2 ml-36">
-            We saw the need—and answered. Jet-lagged? Surf famished? Movie
-            marathon munchies? We're awake, ready, <br /> and waiting. Comfort
-            food is always in session, no questions asked.
+          {/* prettier-ignore */}
+          <p>
+            Over time, our walls began collecting little scenes.
           </p>
+          {/* prettier-ignore */}
           <p className="mt-2 ml-36">
-            No frills. No delay. Just badass rice that hugs your belly and wakes
-            your taste buds. We keep it raw, playful, and <br /> cheeky from wok
-            to bowl.
+            A delivery driver waiting for an order of eight portions at 2 a.m. Someone ordering the same meal <br />
+            for the fourth day in a row. A chef from a neighboring restaurant coming in after a late shift. Someone <br />
+            saying, “That’s a huge portion,” before finishing everything.
           </p>
+          {/* prettier-ignore */}
           <p className="mt-2 ml-36">
-            Rice brings people together, and that’s exactly our secret sauce.
-            Plates are casual. Vibes are cheeky. Every bite <br /> says, “You
-            belong here.”
+            We started by feeding people at odd hours. Somewhere along the way, we became part of their routines.
           </p>
         </div>
 
-        <div className="col-start-3 row-start-2 -mt-8 mb-8 -ml-151 grid grid-cols-2 gap-5">
+        <div className="col-start-3 row-start-2 -mt-16 mb-8 -ml-151 grid grid-cols-2 gap-5 bg-red-500/0">
           <div className="overflow flex aspect-4/3 items-center justify-center border-3 border-r-10 border-[#000000]">
             <img
               src="/about-1.webp"

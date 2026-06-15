@@ -1,3 +1,6 @@
+const h2 =
+  'font-inter text-[21px] font-bold tracking-wider uppercase filter-[drop-shadow(0px_2px_0px_black)] [-webkit-text-stroke:3px_black] [paint-order:stroke_fill]';
+
 export function MobileAbout() {
   return (
     <section className="text-rrb-white relative h-dvh overflow-y-hidden bg-[#fe6305]">
@@ -33,7 +36,7 @@ export function MobileAbout() {
                 <span className="font-inter text-rrb-white relative z-10 text-[clamp(34px,20vw,69px)] font-extrabold tracking-normal whitespace-nowrap uppercase [-webkit-text-stroke:2px_#ffffff] [paint-order:stroke_fill]">
                   About Us
                 </span>
-                <span className="font-inter absolute inset-0 z-0 flex items-center justify-center pt-11.5 text-[clamp(34px,20vw,69px)] font-extrabold tracking-normal whitespace-nowrap text-[#fe6305] uppercase [-webkit-text-stroke:2px_#ffffff] [paint-order:stroke_fill]">
+                <span className="font-inter absolute inset-0 z-0 flex items-center justify-center pt-10.75 text-[clamp(34px,20vw,69px)] font-extrabold tracking-normal whitespace-nowrap text-[#fe6305] uppercase [-webkit-text-stroke:2.5px_#ffffff] [paint-order:stroke_fill]">
                   About Us
                 </span>
               </div>
@@ -58,63 +61,41 @@ export function MobileAbout() {
             </div>
           </div>
 
-          <div className="space-y-6 bg-[#fe6305] px-9.5 pt-8 text-left">
-            <div className="space-y-2">
-              <h2 className="font-inter text-[21px] font-bold tracking-wider uppercase filter-[drop-shadow(0px_2px_0px_black)] [-webkit-text-stroke:3px_black] [paint-order:stroke_fill]">
-                FRIED RICE, DONE RIGHT <br /> SINCE 2023.
-              </h2>
-              <p className="text-rrb-white text-sm leading-snug font-medium">
-                We lit the wok-stoves in 2023, and we haven’t stopped
-                since—whether it's midnight hunger pangs or dawn-day delights,
-                we’re serving hot, hearty bowls in Canggu (Padang Linjong) and
-                Umalas (Dukuh Indah).
-              </p>
-            </div>
+          <div className="space-y-4 bg-[#fe6305] px-9 pt-8 text-left">
+            {/* prettier-ignore */}
+            <p className="text-rrb-white text-sm leading-snug font-medium">
+              Rice Republic started with a very normal problem:
+              being hungry when everything good was closed.
+            </p>
 
-            <div className="space-y-2">
-              <h2 className="font-inter text-[21px] font-bold tracking-wider uppercase filter-[drop-shadow(0px_2px_0px_black)] [-webkit-text-stroke:3px_black] [paint-order:stroke_fill]">
-                WE’RE NOT JUST BOWLS, WE’RE A REPUBLIC.
-              </h2>
-              <p className="text-rrb-white text-sm leading-snug font-medium">
-                From ultra-spicy fried rice to cult-status wagyu fried rice
-                (yeah—that's legendary), each bowl is customizable because bland
-                is not allowed here. Want extra spice, double chicken, or
-                jumbo-sized rice? Done deal.
-              </p>
-            </div>
+            {/* prettier-ignore */}
+            <p className="text-rrb-white text-sm leading-snug font-medium">
+              We didn’t set out to operate 24/7, but we’ve always
+              stayed open late because we know that when the
+              cravings hit, they hit hard. And that’s always been
+              what we’re about: serving something simple, fresh
+              off the wok, and satisfying.
+            </p>
 
-            <div className="space-y-2">
-              <h2 className="font-inter text-[21px] font-bold tracking-wider uppercase filter-[drop-shadow(0px_2px_0px_black)] [-webkit-text-stroke:3px_black] [paint-order:stroke_fill]">
-                LATE-NIGHT CRAVINGS? <br /> EARLY MORNING FEEDS?
-              </h2>
-              <p className="text-rrb-white text-sm leading-snug font-medium">
-                We saw the need—and answered. Jet-lagged? Surf famished? Movie
-                marathon munchies? We're awake, ready, and waiting. Comfort food
-                is always in session, no questions asked.
-              </p>
-            </div>
+            {/* prettier-ignore */}
+            <p className="text-rrb-white text-sm leading-snug font-medium">
+              Over time, our walls began collecting little scenes.
+            </p>
 
-            <div className="space-y-2">
-              <h2 className="font-inter text-[21px] font-bold tracking-wider uppercase filter-[drop-shadow(0px_2px_0px_black)] [-webkit-text-stroke:3px_black] [paint-order:stroke_fill]">
-                ALWAYS HOT, NEVER BASIC.
-              </h2>
-              <p className="text-rrb-white text-sm leading-snug font-medium">
-                No frills. No delay. Just badass rice that hugs your belly and
-                wakes your taste buds. We keep it raw, playful, and cheeky from
-                wok to bowl.
-              </p>
-            </div>
+            {/* prettier-ignore */}
+            <p className="text-rrb-white text-sm leading-snug font-medium">
+              A delivery driver waiting for an order of eight portions at 2 a.m.
+              Someone ordering the same meal for the fourth day in a row. A chef
+              from a neighboring restaurant coming in after a late shift.
+              Someone saying, “That’s a huge portion,” before finishing
+              everything.
+            </p>
 
-            <div className="space-y-2">
-              <h2 className="font-inter text-[21px] font-bold tracking-wider uppercase filter-[drop-shadow(0px_2px_0px_black)] [-webkit-text-stroke:3px_black] [paint-order:stroke_fill]">
-                MORE THAN FOOD—IT’S COMMUNITY.
-              </h2>
-              <p className="text-rrb-white text-sm leading-snug font-medium">
-                Rice brings people together, and that’s exactly our secret
-                sauce. Plates are casual. Vibes are cheeky. Every bite says,
-                “You belong here.”
-              </p>
-            </div>
+            {/* prettier-ignore */}
+            <p className="text-rrb-white text-sm leading-snug font-medium">
+              We started by feeding people at odd hours. Somewhere along the
+              way, we became part of their routines.
+            </p>
           </div>
         </div>
       </div>
