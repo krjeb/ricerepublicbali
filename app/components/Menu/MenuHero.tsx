@@ -2,9 +2,9 @@
 
 import { useState, useEffect } from 'react';
 import { cn } from '../../lib/utils';
-import hero1 from '~/assets/images/background/hero-1.jpg';
-import hero2 from '~/assets/images/background/hero-2.jpg';
-import hero3 from '~/assets/images/background/hero-3.jpeg';
+import hero1 from '~/assets/images/background/hero-1.webp';
+import hero2 from '~/assets/images/background/hero-2.webp';
+import hero3 from '~/assets/images/background/hero-3.webp';
 
 const bgImages = [hero1, hero2, hero3];
 

@@ -1,4 +1,4 @@
-import { Link } from 'react-router';
+import { Link, useLocation } from 'react-router';
 import { motion, type Variants } from '~/lib/motion';
 import { LOGO_COMPONENT, LOGO_COLOR_CLASS } from './constants';
 import { ViewMenuButton } from '../Home/QuickMenu';
@@ -31,18 +31,26 @@ const itemVariants: Variants = {
   },
 };
 
-function NavLink({ name, to }: { name: string; to: string }) {
+function NavLink({
+  name,
+  to,
+  baseColor,
+}: {
+  name: string;
+  to: string;
+  baseColor: string;
+}) {
   return (
     <Link to={to}>
       <motion.span
-        className="font-lazydog text-rrb-yellow relative block cursor-pointer text-[28px] tracking-tight filter-[drop-shadow(0px_2px_0px_var(--color-black))]"
+        className="font-lazydog relative block cursor-pointer text-[28px] tracking-tight filter-[drop-shadow(0px_2px_0px_var(--color-black))]"
         style={{
+          color: baseColor,
           WebkitTextStroke: '4px black',
           paintOrder: 'stroke fill',
         }}
         whileHover={{ color: `var(--color-rrb-white)`, scale: 1.1 }}
         whileTap={{
-          color: 'var(--color-rrb-yellow)',
           y: -5,
           transition: { duration: 0.05 },
         }}
@@ -60,6 +68,11 @@ interface NavbarProps {
 export function DesktopNavbar({ variant = 'yellow' }: NavbarProps) {
   const { openMenu, closeMenu, isOpen } = useMenu();
   const Logo = LOGO_COMPONENT[variant];
+  const { pathname } = useLocation();
+  const isBlogRoute = pathname === '/blog' || pathname.startsWith('/blog/');
+  const navLinkBaseColor = isBlogRoute
+    ? 'var(--color-rrb-orange)'
+    : 'var(--color-rrb-yellow)';
 
   return (
     <motion.nav
@@ -72,7 +85,11 @@ export function DesktopNavbar({ variant = 'yellow' }: NavbarProps) {
       <div className="relative top-4 left-4 flex gap-14">
         {NAV_LINKS.slice(0, 3).map((link) => (
           <motion.div key={link.name} variants={itemVariants}>
-            <NavLink name={link.name} to={link.to} />
+            <NavLink
+              name={link.name}
+              to={link.to}
+              baseColor={navLinkBaseColor}
+            />
           </motion.div>
         ))}
       </div>
@@ -95,7 +112,11 @@ export function DesktopNavbar({ variant = 'yellow' }: NavbarProps) {
       <div className="relative top-4 right-4 flex items-center gap-14">
         {NAV_LINKS.slice(3, 4).map((link) => (
           <motion.div key={link.name} variants={itemVariants}>
-            <NavLink name={link.name} to={link.to} />
+            <NavLink
+              name={link.name}
+              to={link.to}
+              baseColor={navLinkBaseColor}
+            />
           </motion.div>
         ))}
 

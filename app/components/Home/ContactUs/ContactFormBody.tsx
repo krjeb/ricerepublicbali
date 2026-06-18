@@ -3,30 +3,31 @@ import { Mail, User } from 'lucide-react';
 import { useFetcher } from 'react-router';
 import { cn } from '~/lib/utils';
 
+// prettier-ignore
 type ContactFormBodyProps = {
-  fetcher: ReturnType<typeof useFetcher>;
-  submitWrapClassName?: string;
-  submitButtonClassName?: string;
-  borderClassName?: string;
-  innerBorderClassName?: string;
+  fetcher                 : ReturnType<typeof useFetcher>;
+  formId                 ?: string;
+  borderClassName        ?: string;
+  innerBorderClassName   ?: string;
 };
 
+// prettier-ignore
 type ContactFormResponse = {
-  ok?: boolean;
-  error?: string;
-  message?: string;
+  ok      ?: boolean;
+  error   ?: string;
+  message ?: string;
 };
 
 export function ContactFormBody({
   fetcher,
-  submitWrapClassName,
-  submitButtonClassName,
+  formId,
   borderClassName,
   innerBorderClassName,
 }: ContactFormBodyProps) {
   const isSubmitting = fetcher.state !== 'idle';
   const [showSubmittedStyle, setShowSubmittedStyle] = useState(false);
   const response = fetcher.data as ContactFormResponse | undefined;
+  const isMobile = !formId;
 
   useEffect(() => {
     if (fetcher.state === 'idle' && response?.ok === true) {
@@ -40,7 +41,7 @@ export function ContactFormBody({
   }, [fetcher.state, response]);
 
   return (
-    <fetcher.Form method="post" className="w-full">
+    <fetcher.Form id={formId} method="post" className="w-full">
       <div
         className={cn(
           'grid w-full grid-cols-[4rem_1fr] border-2 border-black',
@@ -116,7 +117,7 @@ export function ContactFormBody({
 
         <label
           className={cn(
-            'col-span-2 flex min-h-64 flex-col px-4 py-3.5',
+            'col-span-2 flex min-h-64 flex-col px-4 pt-3.5',
             innerBorderClassName
           )}
         >
@@ -130,24 +131,20 @@ export function ContactFormBody({
         </label>
       </div>
 
-      <div
-        className={cn(
-          '-mt-2 -mr-6.5 -mb-2 flex justify-end',
-          submitWrapClassName
-        )}
-      >
-        <button
-          type="submit"
-          disabled={isSubmitting}
-          className={cn(
-            'font-inter text-6xl font-extrabold tracking-wide transition-all disabled:cursor-not-allowed disabled:opacity-60',
-            'hover:text-rrb-yellow text-black [-webkit-text-stroke:2px_#212121] hover:[-webkit-text-stroke:1.5px_#212121]',
-            submitButtonClassName
-          )}
-        >
-          {isSubmitting ? 'SENDING...' : 'SUBMIT'}
-        </button>
-      </div>
+      {isMobile && (
+        <div className="mt-4 flex justify-end">
+          <button
+            type="submit"
+            disabled={isSubmitting}
+            className={cn(
+              'font-inter text-6xl leading-none font-extrabold tracking-wide transition-all disabled:cursor-not-allowed disabled:opacity-60',
+              'hover:text-rrb-yellow text-black [-webkit-text-stroke:2px_#212121] hover:[-webkit-text-stroke:1.5px_#212121]'
+            )}
+          >
+            {isSubmitting ? 'SENDING...' : 'SUBMIT'}
+          </button>
+        </div>
+      )}
     </fetcher.Form>
   );
 }

@@ -100,10 +100,10 @@ export const MobileFavorites = () => {
             {/* TOP NAME */}
             <h4
               className={cn(
-                'font-inter absolute top-[25%] z-10 text-4xl font-extrabold text-white uppercase drop-shadow-[3px_3px_0_var(--color-rrb-orange)]',
+                'font-inter absolute top-[25%] z-10 text-[clamp(20px,8vw,36px)] font-extrabold text-white uppercase drop-shadow-[3px_3px_0_var(--color-rrb-orange)]',
                 currentDish.bottomName == 'Fried Noodles'
-                  ? 'left-[27.5%]'
-                  : 'left-[18%]'
+                  ? 'left-[29%]'
+                  : 'left-[16%]'
               )}
             >
               {currentDish.topName}
@@ -124,10 +124,10 @@ export const MobileFavorites = () => {
             {/* BOTTOM NAME */}
             <h4
               className={cn(
-                'font-inter absolute bottom-[25%] z-10 text-4xl font-extrabold text-white uppercase drop-shadow-[-3px_-3px_0_var(--color-rrb-orange)]',
+                'font-inter absolute bottom-[25%] z-10 text-[clamp(20px,8vw,36px)] font-extrabold text-white uppercase drop-shadow-[-3px_-3px_0_var(--color-rrb-orange)]',
                 currentDish.bottomName == 'Fried Noodles'
-                  ? 'right-[14%]'
-                  : 'right-[18%]'
+                  ? 'right-[16%]'
+                  : 'right-[14%]'
               )}
             >
               {currentDish.bottomName}

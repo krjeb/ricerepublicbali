@@ -75,7 +75,7 @@ export function MobileFooter({ footerVariant = 'yellow' }: MobileFooterProps) {
       className={`${getFooterBackground(footerVariant, 'mobile')} w-full max-w-full overflow-x-clip px-2 pt-3 pb-2 text-black`}
     >
       <div key={pathname} className="mx-auto w-full max-w-full space-y-2">
-        <div className="grid grid-cols-[1.02fr_1fr] gap-2">
+        <div className="grid grid-cols-[0.9fr_1.1fr] gap-2 bg-red-500/0">
           <nav
             aria-label="Footer navigation"
             className="bg-rrb-orange h-fit rounded-2xl border-2 border-black px-10"
@@ -120,7 +120,7 @@ export function MobileFooter({ footerVariant = 'yellow' }: MobileFooterProps) {
                 </p>
               </div>
               <div className="bg-rrb-orange mt-auto rounded-[14px] px-4 pt-3 pb-2 shadow-[0_-4px_0_black]">
-                <span className="font-lazydog text-[28px] leading-none tracking-normal text-white uppercase [-webkit-text-stroke:3px_black] [paint-order:stroke_fill]">
+                <span className="font-lazydog text-[clamp(20px,7vw,28px)] leading-none tracking-normal text-white uppercase [-webkit-text-stroke:3px_black] [paint-order:stroke_fill]">
                   Serving at
                 </span>
               </div>
@@ -143,7 +143,7 @@ export function MobileFooter({ footerVariant = 'yellow' }: MobileFooterProps) {
                 </p>
               </div>
               <div className="bg-rrb-orange mt-auto rounded-[14px] px-3 pt-3 pb-2 shadow-[0_-4px_0_black]">
-                <span className="font-lazydog text-[28px] leading-none tracking-normal text-white uppercase [-webkit-text-stroke:3px_black] [paint-order:stroke_fill]">
+                <span className="font-lazydog text-[clamp(20px,7vw,28px)] leading-none tracking-normal text-white uppercase [-webkit-text-stroke:3px_black] [paint-order:stroke_fill]">
                   Opening Hr
                 </span>
               </div>
@@ -152,7 +152,7 @@ export function MobileFooter({ footerVariant = 'yellow' }: MobileFooterProps) {
         </div>
 
         <motion.div
-          className="mr-2 flex max-w-full justify-start gap-2"
+          className="flex w-full gap-2 pb-1"
           variants={socialLinksContainerVariants}
           initial="hidden"
           whileInView="visible"
@@ -164,10 +164,16 @@ export function MobileFooter({ footerVariant = 'yellow' }: MobileFooterProps) {
               href={link.href}
               target="_blank"
               rel="noreferrer"
-              className="bg-rrb-orange flex h-fit shrink-0 items-center justify-center rounded-2xl border-2 border-black text-center shadow-[0_4px_0_#212121]"
+              className="bg-rrb-orange flex h-fit min-w-0 flex-1 items-center justify-center rounded-2xl border-2 border-black text-center shadow-[0_4px_0_#212121]"
               variants={socialLinkVariants}
             >
-              <span className="font-lazydog px-2 pt-4 pb-2 text-[20.2px] leading-none tracking-[0.02em] text-white uppercase [-webkit-text-stroke:3px_black] [paint-order:stroke_fill]">
+              <span
+                className={`font-lazydog leading-none tracking-[0.02em] text-white uppercase [-webkit-text-stroke:3px_black] [paint-order:stroke_fill] ${
+                  link.name === 'Instagram'
+                    ? 'px-2 pt-4.25 pb-2.75 text-[clamp(13px,3.8vw,18px)]'
+                    : 'px-2 pt-4 pb-2 text-[clamp(13px,6vw,19px)]'
+                }`}
+              >
                 {link.name}
               </span>
             </motion.a>
@@ -180,7 +186,7 @@ export function MobileFooter({ footerVariant = 'yellow' }: MobileFooterProps) {
             return (
               <motion.div
                 key={link.name}
-                className="relative"
+                className="relative min-w-0 flex-1"
                 variants={socialLinkVariants}
               >
                 <button
@@ -192,10 +198,10 @@ export function MobileFooter({ footerVariant = 'yellow' }: MobileFooterProps) {
                   }
                   aria-expanded={isOpen}
                   aria-controls={panelId}
-                  className="bg-rrb-orange relative flex h-fit items-center justify-center rounded-2xl border-2 border-black text-center shadow-[0_4px_0_#212121]"
+                  className="bg-rrb-orange relative flex h-fit w-full items-center justify-center rounded-2xl border-2 border-black text-center shadow-[0_4px_0_#212121]"
                 >
                   <span
-                    className={`font-lazydog px-2 pt-4 pb-2 text-[20.2px] leading-none tracking-[0.02em] text-white uppercase transition-opacity duration-200 [-webkit-text-stroke:3px_black] [paint-order:stroke_fill] ${
+                    className={`font-lazydog px-2 pt-4 pb-2 text-[clamp(13px,6vw,20px)] leading-none tracking-[0.02em] text-white uppercase transition-opacity duration-200 [-webkit-text-stroke:3px_black] [paint-order:stroke_fill] ${
                       isOpen ? 'opacity-0' : 'opacity-100'
                     }`}
                   >

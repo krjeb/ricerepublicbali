@@ -159,6 +159,7 @@ export function DesktopGallery() {
             {
               src: gallerySeventeen,
               alt: 'Rice Republic gallery image 17',
+              imgClassName: 'object-[50%_90%]',
             },
             {
               src: galleryEighteen,

@@ -61,13 +61,27 @@ export const ThumbnailCard = ({
       {/* DISH NAME */}
       <div className="pointer-events-none absolute inset-0 z-20">
         <div className="absolute top-0 left-0 z-20 flex w-full flex-col items-start">
-          <h3 className="font-inter text-rrb-white -translate-x-1 -translate-y-1/2 text-[40px] font-extrabold uppercase [-webkit-text-stroke:2px_#fe6305] [paint-order:stroke_fill] text-shadow-[5px_5px_0px_#fe6305]">
+          <h3
+            className={cn(
+              'font-inter text-rrb-white -translate-x-1 font-extrabold uppercase [-webkit-text-stroke:2px_#fe6305] [paint-order:stroke_fill]',
+              item.category === 'Noodles'
+                ? '-translate-y-5.5 text-[clamp(25px,10vw,30px)] text-shadow-[4px_4px_0px_#fe6305] md:-translate-y-1/2 md:text-[clamp(25px,10vw,40px)] md:text-shadow-[5px_5px_0px_#fe6305]'
+                : '-translate-y-1/2 text-[clamp(25px,10vw,40px)] text-shadow-[5px_5px_0px_#fe6305]'
+            )}
+          >
             {item.topName}
           </h3>
         </div>
 
         <div className="absolute right-0 bottom-0 z-20 flex w-full flex-col items-end">
-          <h3 className="font-inter text-rrb-white translate-x-3 translate-y-1/2 text-[40px] font-extrabold uppercase [-webkit-text-stroke:2px_#fe6305] [paint-order:stroke_fill] text-shadow-[-5px_-5px_0px_#fe6305]">
+          <h3
+            className={cn(
+              'font-inter text-rrb-white translate-x-3 font-extrabold uppercase [-webkit-text-stroke:2px_#fe6305] [paint-order:stroke_fill]',
+              item.category === 'Noodles'
+                ? 'translate-y-7 text-[clamp(25px,10vw,30px)] text-shadow-[-4px_-4px_0px_#fe6305] md:translate-y-1/2 md:text-[clamp(25px,10vw,40px)] md:text-shadow-[-5px_-5px_0px_#fe6305]'
+                : 'translate-y-1/2 text-[clamp(25px,10vw,40px)] text-shadow-[-5px_-5px_0px_#fe6305]'
+            )}
+          >
             {item.bottomName}
           </h3>
         </div>

@@ -12,6 +12,7 @@ import {
   LayoutGroup,
   type PanInfo,
 } from '~/lib/motion';
+import { ChevronDown, ChevronUp } from 'lucide-react';
 import { type MenuItem } from '../menu.data';
 import { ThumbnailCard } from './ThumbnailCard';
 import { cn } from '~/lib/utils';
@@ -27,7 +28,6 @@ const VISIBLE_OFFSET = 2;
 const RENDER_OFFSET = 2;
 const DRAG_OFFSET_THRESHOLD = 34;
 const DRAG_VELOCITY_THRESHOLD = 240;
-const MAX_DRAG_PREVIEW_OFFSET = 96;
 const DRAG_PROGRESS_DISTANCE = 240;
 
 const clamp = (value: number, min: number, max: number) =>
@@ -73,6 +73,14 @@ export const MobileStage = ({
   const [selectedItem, setSelectedItem] = useState<MenuItem | null>(null);
   const [dragProgress, setDragProgress] = useState(0);
   const [isDragging, setIsDragging] = useState(false);
+
+  const handleStageScroll = useCallback((direction: 1 | -1) => {
+    if (typeof window === 'undefined') {
+      return;
+    }
+
+    window.scrollBy({ top: direction * 400, left: 0, behavior: 'smooth' });
+  }, []);
 
   const canMoveFocus = useCallback(
     (direction: 1 | -1) => {
@@ -188,6 +196,23 @@ export const MobileStage = ({
   return (
     <>
       <div className="@container-[size] relative mx-auto h-[90svh] w-full overflow-hidden bg-[#fe6305]">
+        <button
+          type="button"
+          onClick={() => handleStageScroll(-1)}
+          className="absolute right-3 bottom-4 z-100 flex h-13 w-13 items-center justify-center rounded-full border-[2.75px] border-black bg-white pb-0.5 text-black"
+          aria-label="Scroll menu up"
+        >
+          <ChevronUp size={40} strokeWidth={2.25} />
+        </button>
+        <button
+          type="button"
+          onClick={() => handleStageScroll(1)}
+          className="absolute top-4 right-3 z-100 flex h-13 w-13 items-center justify-center rounded-full border-[2.75px] border-black bg-white pt-1 text-black"
+          aria-label="Scroll menu down"
+        >
+          <ChevronDown size={40} strokeWidth={2.25} />
+        </button>
+
         <div className="pointer-events-none absolute top-[25.5%] right-2 z-110">
           <span
             className={cn(

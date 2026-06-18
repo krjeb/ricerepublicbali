@@ -33,7 +33,7 @@ function CategoryBox({
           <div key={i} className="relative leading-none">
             {/* BOTTOM LAYER: The stroke */}
             <span
-              className="font-inter text-[20px] leading-5 font-extrabold -tracking-wide uppercase md:text-[18px]"
+              className="font-inter leading-[clamp(5, 1vw, 6)] text-[clamp(18px,5vw,22px)] font-extrabold -tracking-wide uppercase md:text-[18px] md:leading-5"
               style={{
                 WebkitTextStroke: '2.5px black',
                 color: 'transparent',
@@ -44,7 +44,7 @@ function CategoryBox({
 
             {/* TOP LAYER: The mask */}
             <span
-              className="font-inter text-rrb-white absolute inset-0 text-[20px] leading-5 font-extrabold -tracking-wide uppercase md:text-[18px]"
+              className="font-inter text-rrb-white leading-[clamp(5, 1vw, 6)] absolute inset-0 text-[clamp(18px,5vw,22px)] font-extrabold -tracking-wide uppercase md:text-[18px] md:leading-5"
               aria-hidden="true"
             >
               {label}

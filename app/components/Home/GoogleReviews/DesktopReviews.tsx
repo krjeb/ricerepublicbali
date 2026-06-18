@@ -185,7 +185,7 @@ const GoogleBadge = () => {
           </div>
 
           {/* CENTER LOGO */}
-          <div className="relative flex h-24 w-24 items-center justify-center rounded-full pb-1 pl-1 transition-transform duration-300">
+          <div className="relative flex h-28 w-28 rotate-3 items-center justify-center rounded-full pb-1 pl-1 transition-transform duration-300">
             <img
               src="/google.svg"
               alt="Google Logo"
@@ -214,7 +214,7 @@ export const DesktopReviews = () => {
       </div>
 
       {/* CARDS CONTAINER */}
-      <div className="relative mx-auto">
+      <div className="relative mx-auto h-180 w-full max-w-335 px-22.5">
         {/* Location Badges */}
         <LocationBadge
           location="Rice Republic Canggu"

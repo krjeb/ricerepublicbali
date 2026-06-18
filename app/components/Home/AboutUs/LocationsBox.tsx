@@ -3,8 +3,8 @@ import { motion, AnimatePresence } from '~/lib/motion';
 import { cn } from '~/lib/utils';
 import { MapPin } from 'lucide-react';
 
-import cangguImg from '../../../assets/images/canggu-storefront.jpg';
-import umalasImg from '../../../assets/images/umalas-storefront.jpg';
+import cangguImg from '../../../assets/images/canggu-storefront.webp';
+import umalasImg from '../../../assets/images/umalas-storefront.webp';
 
 const LOCATIONS = [
   {

@@ -1,18 +1,15 @@
-import { type RouteConfig, index, route } from '@react-router/dev/routes';
+// prettier-ignore
+import { type RouteConfig, index, route, layout } from '@react-router/dev/routes';
 
+// prettier-ignore
 export default [
-  // Homepage (/)
-  index('routes/home.tsx'),
-
-  // Menu page (/menu)
-  route('menu', 'routes/menu.tsx'),
-
-  // Gallery page (/gallery)
+  index(           'routes/home.tsx'),
+  route('menu',    'routes/menu.tsx'),
   route('gallery', 'routes/gallery.tsx'),
+  route('about',   'routes/about.tsx'),
 
-  // About page (/about)
-  route('about', 'routes/about.tsx'),
-
-  // Blog page (/blog)
-  route('blog', 'routes/blog.tsx'),
+  layout('routes/blog.tsx', [
+    route('blog',       'routes/blog._index.tsx'),
+    route('blog/:slug', 'routes/blog.$slug.tsx'),
+  ]),
 ] satisfies RouteConfig;

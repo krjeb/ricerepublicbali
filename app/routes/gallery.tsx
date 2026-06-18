@@ -7,7 +7,7 @@ export function meta({}: Route.MetaArgs) {
   return [{ title: 'Gallery | Rice Republic Bali' }];
 }
 
-export default function gallery() {
+export default function Gallery() {
   const { setNavVariant, setFooterVariant } = useOutletContext<{
     setNavVariant: (variant: 'yellow' | 'orange' | 'white') => void;
     setFooterVariant: (
