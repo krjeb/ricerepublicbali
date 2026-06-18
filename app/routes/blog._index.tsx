@@ -64,27 +64,46 @@ export default function BlogIndex() {
         </div>
 
         <AnimatePresence mode="wait">
-          <motion.div
-            key={activeCategory}
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.2 }}
-            className="grid grid-cols-1 gap-6 bg-red-500/0 md:grid-cols-3"
-          >
-            {filteredPosts.map((post) => (
-              <motion.div
-                key={post._id}
-                layout
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                exit={{ opacity: 0 }}
-                transition={{ duration: 0.2 }}
-              >
-                <BlogPostCard post={post} />
-              </motion.div>
-            ))}
-          </motion.div>
+          {filteredPosts.length === 0 ? (
+            <motion.div
+              key="empty"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.8 }}
+              className="flex min-h-100 w-full flex-col items-center justify-center space-y-2 bg-red-500/0 text-center md:space-y-3"
+            >
+              <p className="font-lazydog text-rrb-orange text-[30px] drop-shadow-[0_1.5px_0_var(--color-black)] [-webkit-text-stroke:3px_black] [paint-order:stroke_fill] md:text-[48px] md:drop-shadow-[0_3px_0_var(--color-black)]">
+                No posts yet
+              </p>
+              <p className="font-lazydog text-[clamp(18px,13px+1.127vw,28px)] text-black">
+                We started with fried rice. <br />
+                The writing comes next.
+              </p>
+            </motion.div>
+          ) : (
+            <motion.div
+              key={activeCategory}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.2 }}
+              className="grid grid-cols-1 gap-6 bg-red-500/0 md:grid-cols-3"
+            >
+              {filteredPosts.map((post) => (
+                <motion.div
+                  key={post._id}
+                  layout
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  exit={{ opacity: 0 }}
+                  transition={{ duration: 0.2 }}
+                >
+                  <BlogPostCard post={post} />
+                </motion.div>
+              ))}
+            </motion.div>
+          )}
         </AnimatePresence>
       </div>
     </div>
