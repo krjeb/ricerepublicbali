@@ -1,11 +1,18 @@
 import { useEffect } from 'react';
 import { useOutletContext } from 'react-router';
-import type { Route } from './+types/home';
 import { DesktopGallery, MobileGallery } from '~/components/Gallery';
+import { type MetaFunction } from 'react-router';
 
-export function meta({}: Route.MetaArgs) {
-  return [{ title: 'Gallery | Rice Republic Bali' }];
-}
+export const meta: MetaFunction = () => {
+  return [
+    { title: 'Photo Gallery | Rice Republic Bali' },
+    {
+      name: 'description',
+      content:
+        'A look inside Rice Republic Bali. The kitchen, the food, and the late-night crowd that keeps it running.',
+    },
+  ];
+};
 
 export default function Gallery() {
   const { setNavVariant, setFooterVariant } = useOutletContext<{

@@ -1,10 +1,17 @@
 import { useEffect } from 'react';
 import { Outlet, useOutletContext } from 'react-router';
-import type { Route } from './+types/home';
+import { type MetaFunction } from 'react-router';
 
-export function meta({}: Route.MetaArgs) {
-  return [{ title: 'Blog | Rice Republic Bali' }];
-}
+export const meta: MetaFunction = () => {
+  return [
+    { title: 'Blog | Rice Republic Bali, Canggu & Umalas' },
+    {
+      name: 'description',
+      content:
+        'Stories from the wok: late-night regulars, big portions, and what keeps Rice Republic Bali open in Canggu and Umalas.',
+    },
+  ];
+};
 
 export default function Blog() {
   const { setNavVariant, setFooterVariant } = useOutletContext<{

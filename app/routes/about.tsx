@@ -2,10 +2,18 @@ import { useEffect } from 'react';
 import { useOutletContext } from 'react-router';
 import type { Route } from './+types/home';
 import { DesktopAbout, MobileAbout } from '~/components/About';
+import { type MetaFunction } from 'react-router';
 
-export function meta({}: Route.MetaArgs) {
-  return [{ title: 'About | Rice Republic Bali' }];
-}
+export const meta: MetaFunction = () => {
+  return [
+    { title: 'About Rice Republic | Fried Rice in Canggu & Umalas' },
+    {
+      name: 'description',
+      content:
+        "Open since 2023, still cooking every order fresh off the wok. The story behind Rice Republic's 24-hour fried rice in Canggu and Umalas.",
+    },
+  ];
+};
 
 export default function About() {
   const { setNavVariant } = useOutletContext<{

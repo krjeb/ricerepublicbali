@@ -12,10 +12,18 @@ import {
   SectionTracker,
   ContactUs,
 } from '~/components/Home';
+import { type MetaFunction } from 'react-router';
 
-export function meta({}: Route.MetaArgs) {
-  return [{ title: 'Rice Republic Bali: Fried Rice, Done Right' }];
-}
+export const meta: MetaFunction = () => {
+  return [
+    { title: 'Rice Republic Bali | Fried Rice in Canggu & Umalas' },
+    {
+      name: 'description',
+      content:
+        'Fresh wok-cooked fried rice and noodles in Bali. Visit Rice Republic in Canggu or Umalas, or order through GrabFood and GoFood.',
+    },
+  ];
+};
 
 export async function action(args: Parameters<typeof handleContactAction>[0]) {
   return handleContactAction(args);

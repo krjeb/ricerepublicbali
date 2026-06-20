@@ -7,10 +7,18 @@ import {
   MenuStage,
   menuData,
 } from '~/components/Menu';
+import { type MetaFunction } from 'react-router';
 
-export function meta({}: Route.MetaArgs) {
-  return [{ title: 'Menu | Rice Republic Bali' }];
-}
+export const meta: MetaFunction = () => {
+  return [
+    { title: 'Menu | Rice Republic Fried Rice & Noodles, Canggu & Umalas' },
+    {
+      name: 'description',
+      content:
+        'Ten fried rice varieties, noodles, and more, wok-cooked fresh to order in Canggu and Umalas. See the full Rice Republic menu.',
+    },
+  ];
+};
 
 export default function Menu() {
   const { setNavVariant } = useOutletContext<{
