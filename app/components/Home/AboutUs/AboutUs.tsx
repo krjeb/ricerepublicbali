@@ -45,14 +45,14 @@ function AboutUsMobile() {
         {/* BODY TEXT */}
         <div className="font-inter space-y-6 text-left text-[clamp(15px,4.5vw,18px)] leading-snug font-semibold text-black">
           <p>
-            FRIED RICE, DONE RIGHT—and always since 2023. Rice Republic Bali
-            brings cult favorite flavors like Republic fried rice (yes, it’s a
-            legend) and anchovy-kicked Kampung fried rice, served anytime—in
-            Canggu and Umalas.
+            FRIED RICE, DONE RIGHT. Rice Republic Bali opened in 2023. Tens of
+            thousands of portions later, we're still cooking every order fresh
+            off the wok.
           </p>
           <p>
-            We’re more than plates—we’re a 24/7 comfort food community where
-            every bite is casual, witty, and built to share.
+            Whether it's lunchtime or two in the morning, our fried rice and
+            noodles are the kind of comfort food made to satisfy your cravings
+            and hit the spot every time.
           </p>
         </div>
 
@@ -86,14 +86,14 @@ function AboutUsDesktop() {
 
           <div className="font-inter -mr-6 space-y-8 text-[22.5px] leading-[1.15] font-semibold tracking-tight text-black">
             <p>
-              FRIED RICE, DONE RIGHT—and always since 2023. Rice Republic Bali
-              brings cult favorite flavors like Republic fried rice (yes, it's a
-              legend) and anchovy-kick Kampung fried rice, served anytime—in
-              Canggu and Umalas.
+              FRIED RICE, DONE RIGHT. Rice Republic Bali opened in 2023. Tens of
+              thousands of portions later, we're still cooking every order fresh
+              off the wok.
             </p>
             <p>
-              We're more than plates—we're a 24/7 comfort food community where
-              every bite is casual, witty, and built to share.
+              Whether it's lunchtime or two in the morning, our fried rice and
+              noodles are the kind of comfort food made to satisfy your cravings
+              and hit the spot every time.
             </p>
           </div>
 
