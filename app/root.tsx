@@ -10,6 +10,95 @@ import '@fontsource-variable/inter';
 
 import './app.css';
 
+const restaurantSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'Rice Republic Bali',
+  url: 'https://www.ricerepublicbali.com',
+  sameAs: [
+    'https://www.instagram.com/ricerepublicbali/',
+    'https://www.tiktok.com/@ricerepublicbali',
+  ],
+  department: [
+    {
+      '@type': 'Restaurant',
+      name: 'Rice Republic Canggu',
+      image:
+        'https://www.ricerepublicbali.com/assets/hero-center-Hb3cqDAp.webp',
+      url: 'https://www.ricerepublicbali.com',
+      telephone: '+62 813-3760-0955',
+      priceRange: 'Rp 25,000–50,000',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Jl. Canggu Padang Linjong No.65A',
+        addressLocality: 'Canggu',
+        addressRegion: 'Bali',
+        postalCode: '80363',
+        addressCountry: 'ID',
+      },
+      geo: {
+        '@type': 'GeoCoordinates',
+        latitude: -8.6457512,
+        longitude: 115.1348536,
+      },
+      openingHoursSpecification: {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: [
+          'Monday',
+          'Tuesday',
+          'Wednesday',
+          'Thursday',
+          'Friday',
+          'Saturday',
+          'Sunday',
+        ],
+        opens: '00:00',
+        closes: '23:59',
+      },
+      servesCuisine: ['Asian', 'Indonesian', 'Chinese'],
+      menu: 'https://www.ricerepublicbali.com/menu',
+    },
+    {
+      '@type': 'Restaurant',
+      name: 'Rice Republic Umalas',
+      image:
+        'https://www.ricerepublicbali.com/assets/umalas-storefront-QfR26Ko1.webp',
+      url: 'https://www.ricerepublicbali.com',
+      telephone: '+62 821-3573-8614',
+      priceRange: 'Rp 50,000–75,000',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Jl. Dukuh Indah No.41',
+        addressLocality: 'Kerobokan',
+        addressRegion: 'Bali',
+        postalCode: '80361',
+        addressCountry: 'ID',
+      },
+      geo: {
+        '@type': 'GeoCoordinates',
+        latitude: -8.6650902,
+        longitude: 115.1638956,
+      },
+      openingHoursSpecification: {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: [
+          'Monday',
+          'Tuesday',
+          'Wednesday',
+          'Thursday',
+          'Friday',
+          'Saturday',
+          'Sunday',
+        ],
+        opens: '14:00',
+        closes: '00:00',
+      },
+      servesCuisine: ['Asian', 'Indonesian', 'Chinese'],
+      menu: 'https://www.ricerepublicbali.com/menu',
+    },
+  ],
+};
+
 export const links = () => [
   {
     rel: 'preload',
@@ -62,6 +151,10 @@ export default function App() {
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         <Meta />
         <Links />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(restaurantSchema) }}
+        />
       </head>
       <body className={`font-inter ${getBodyBackground()}`}>
         <MenuProvider>
