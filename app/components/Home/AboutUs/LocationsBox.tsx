@@ -9,6 +9,7 @@ const LOCATIONS = [
     name: 'JL. CANGGU PADANG LINJONG',
     img: '/images/canggu-storefront.webp',
     srcSet: '/images/canggu-storefront-600w.webp 600w, /images/canggu-storefront-1000w.webp 1000w, /images/canggu-storefront.webp 1440w',
+    alt: 'Rice Republic Canggu storefront exterior',
     position: 'center',
   },
   {
@@ -16,6 +17,7 @@ const LOCATIONS = [
     name: 'JL. DUKUH INDAH, UMALAS',
     img: '/images/umalas-storefront.webp',
     srcSet: '/images/umalas-storefront-600w.webp 600w, /images/umalas-storefront-1000w.webp 1000w, /images/umalas-storefront.webp 1440w',
+    alt: 'Rice Republic Umalas storefront exterior',
     position: 'bottom',
   },
 ];
@@ -109,6 +111,7 @@ export function LocationsBox() {
               src={LOCATIONS[activeIndex].img}
               srcSet={LOCATIONS[activeIndex].srcSet}
               sizes="(min-width: 768px) 520px, 0px"
+              alt={LOCATIONS[activeIndex].alt}
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: -20 }}
