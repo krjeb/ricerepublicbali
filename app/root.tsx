@@ -8,7 +8,7 @@ import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 import '@fontsource-variable/inter';
 
-import './app.css';
+import appStyles from './app.css?inline';
 
 const restaurantSchema = {
   '@context': 'https://schema.org',
@@ -162,6 +162,7 @@ export default function App() {
           href="/favicon-32x32.png"
         />
         <Meta />
+        <style dangerouslySetInnerHTML={{ __html: appStyles }} />
         <Links />
         <script
           type="application/ld+json"
