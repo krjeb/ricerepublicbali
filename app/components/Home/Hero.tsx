@@ -4,8 +4,6 @@ import { useState, useEffect } from 'react';
 import { cn } from '../../lib/utils';
 import { QuickMenu } from './QuickMenu';
 import { motion, type Variants } from '~/lib/motion';
-import heroVideoWebm from '~/assets/images/background/hero-video.webm';
-import heroVideoOptimized from '~/assets/images/background/hero-video-optimized-v2.mp4';
 import heroLeft from '~/assets/images/background/hero-left.webp';
 import heroCenter from '~/assets/images/background/hero-center.webp';
 import heroRight from '~/assets/images/background/hero-right.webp';
@@ -65,10 +63,11 @@ export function Hero() {
           loop
           muted
           playsInline
+          preload="none"
           className="absolute inset-0 z-0 h-full w-full object-cover"
         >
-          <source src={heroVideoWebm} type="video/webm" />
-          <source src={heroVideoOptimized} type="video/mp4" />
+          <source src="/hero-video.webm" type="video/webm" />
+          <source src="/hero-video-optimized-v2.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
 
