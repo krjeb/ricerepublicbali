@@ -30,6 +30,7 @@ export const DesktopFavorites = () => {
         <div className="mr-8 flex items-center">
           <Link
             to="/menu"
+            aria-label="View menu"
             className={cn(
               'bg-rrb-orange border-2 border-black px-5 py-2 shadow-[4px_4px_0px_0px_black]',
               'transition-all hover:shadow-[0px_0px_0px_black] active:-translate-y-1',
