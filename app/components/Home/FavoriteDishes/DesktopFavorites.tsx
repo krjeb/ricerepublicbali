@@ -65,6 +65,8 @@ export const DesktopFavorites = () => {
               <div className="relative h-full w-full overflow-hidden rounded-full border-4 bg-black">
                 <img
                   src={dish.img}
+                  srcSet={dish.srcSet}
+                  sizes="(min-width: 768px) calc((100vw - 160px) / 5), 0px"
                   alt={dish.alt}
                   className="linear h-full w-full scale-130 object-cover transition-transform duration-2000 group-hover:-rotate-180"
                   style={{

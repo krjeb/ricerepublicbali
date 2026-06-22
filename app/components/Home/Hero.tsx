@@ -4,9 +4,9 @@ import { useState, useEffect } from 'react';
 import { cn } from '../../lib/utils';
 import { QuickMenu } from './QuickMenu';
 import { motion, type Variants } from '~/lib/motion';
-import heroLeft from '~/assets/images/background/hero-left.webp';
-import heroCenter from '~/assets/images/background/hero-center.webp';
-import heroRight from '~/assets/images/background/hero-right.webp';
+const heroLeft   = '/images/hero-left.webp';
+const heroCenter = '/images/hero-center.webp';
+const heroRight  = '/images/hero-right.webp';
 
 const containerVariants: Variants = {
   visible: {
@@ -78,6 +78,8 @@ export function Hero() {
         <div className="h-full w-1/3 overflow-hidden border-r-2 border-black">
           <img
             src={heroLeft}
+            srcSet="/images/hero-left-600w.webp 600w, /images/hero-left-1000w.webp 1000w, /images/hero-left.webp 1440w"
+            sizes="33vw"
             className="h-full w-full scale-105 object-cover transition-transform duration-700 ease-in-out will-change-transform hover:scale-125"
             alt="Rice Republic vibe 1"
           />
@@ -85,6 +87,8 @@ export function Hero() {
         <div className="h-full w-1/3 overflow-hidden border-r-2 border-black">
           <img
             src={heroCenter}
+            srcSet="/images/hero-center-600w.webp 600w, /images/hero-center-1000w.webp 1000w, /images/hero-center.webp 1440w"
+            sizes="33vw"
             className="h-full w-full scale-110 object-cover object-[65%_center] transition-transform duration-700 will-change-transform hover:scale-125"
             alt="Rice Republic vibe 2"
           />
@@ -92,6 +96,8 @@ export function Hero() {
         <div className="h-full w-1/3 overflow-hidden">
           <img
             src={heroRight}
+            srcSet="/images/hero-right-600w.webp 600w, /images/hero-right-1000w.webp 1000w, /images/hero-right.webp 1440w"
+            sizes="33vw"
             className="h-full w-full scale-110 object-cover object-[48%_center] transition-transform duration-700 will-change-transform hover:scale-125"
             alt="Rice Republic vibe 3"
           />

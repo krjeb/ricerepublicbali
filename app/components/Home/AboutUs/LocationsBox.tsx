@@ -3,20 +3,19 @@ import { motion, AnimatePresence } from '~/lib/motion';
 import { cn } from '~/lib/utils';
 import { MapPin } from 'lucide-react';
 
-import cangguImg from '../../../assets/images/canggu-storefront.webp';
-import umalasImg from '../../../assets/images/umalas-storefront.webp';
-
 const LOCATIONS = [
   {
     id: 0,
     name: 'JL. CANGGU PADANG LINJONG',
-    img: cangguImg,
+    img: '/images/canggu-storefront.webp',
+    srcSet: '/images/canggu-storefront-600w.webp 600w, /images/canggu-storefront-1000w.webp 1000w, /images/canggu-storefront.webp 1440w',
     position: 'center',
   },
   {
     id: 1,
     name: 'JL. DUKUH INDAH, UMALAS',
-    img: umalasImg,
+    img: '/images/umalas-storefront.webp',
+    srcSet: '/images/umalas-storefront-600w.webp 600w, /images/umalas-storefront-1000w.webp 1000w, /images/umalas-storefront.webp 1440w',
     position: 'bottom',
   },
 ];
@@ -108,6 +107,8 @@ export function LocationsBox() {
             <motion.img
               key={activeIndex}
               src={LOCATIONS[activeIndex].img}
+              srcSet={LOCATIONS[activeIndex].srcSet}
+              sizes="(min-width: 768px) 520px, 0px"
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: -20 }}

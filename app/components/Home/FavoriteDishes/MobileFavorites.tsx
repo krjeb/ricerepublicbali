@@ -113,6 +113,8 @@ export const MobileFavorites = () => {
             <div className="h-60 w-60 overflow-hidden rounded-full bg-[#000000]">
               <img
                 src={currentDish.img}
+                srcSet={currentDish.srcSet}
+                sizes="240px"
                 alt={currentDish.alt}
                 className="h-full w-full scale-138 object-cover"
                 style={{

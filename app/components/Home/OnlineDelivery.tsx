@@ -85,7 +85,7 @@ export const OnlineDelivery = ({ onClose }: Props) => {
           {/* Image Box */}
           <div className="relative -mt-2 -mr-2 h-16 w-24 shrink-0 overflow-hidden rounded-2xl shadow-[0px_0px_4px_#00000040]">
             <picture>
-              <source srcSet="/delivery.webp" type="image/webp" />
+              <source srcSet="/images/delivery-400w.webp 400w, /delivery.webp 1080w" sizes="168px" type="image/webp" />
               <img
                 src="/delivery.webp"
                 className="h-full w-full scale-136 object-cover"
@@ -136,7 +136,7 @@ export const OnlineDelivery = ({ onClose }: Props) => {
           {/* Image Box */}
           <div className="relative -mr-2 ml-1 h-22 w-22 shrink-0 overflow-hidden rounded-2xl shadow-[0px_0px_4px_#00000040]">
             <picture>
-              <source srcSet="/delivery.webp" type="image/webp" />
+              <source srcSet="/images/delivery-400w.webp 400w, /delivery.webp 1080w" sizes="168px" type="image/webp" />
               <img
                 src="/delivery.webp"
                 className="h-full w-full object-cover"

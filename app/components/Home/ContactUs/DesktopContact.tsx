@@ -3,11 +3,17 @@ import { useFetcher } from 'react-router';
 import { cn } from '~/lib/utils';
 import { ContactFormBody } from './ContactFormBody';
 
-import imgSrc1 from '../../../assets/images/background/desktop-contact-1.webp';
-import imgSrc2 from '../../../assets/images/background/desktop-contact-2.webp';
-import imgSrc3 from '../../../assets/images/background/desktop-contact-3.webp';
+const IMAGE_SOURCES = [
+  '/images/desktop-contact-1.webp',
+  '/images/desktop-contact-2.webp',
+  '/images/desktop-contact-3.webp',
+];
 
-const IMAGE_SOURCES = [imgSrc1, imgSrc2, imgSrc3];
+const IMAGE_SRCSETS = [
+  '/images/desktop-contact-1-800w.webp 800w, /images/desktop-contact-1-1200w.webp 1200w, /images/desktop-contact-1.webp 1920w',
+  '/images/desktop-contact-2-800w.webp 800w, /images/desktop-contact-2-1200w.webp 1200w, /images/desktop-contact-2.webp 1920w',
+  '/images/desktop-contact-3-800w.webp 800w, /images/desktop-contact-3-1200w.webp 1200w, /images/desktop-contact-3.webp 1920w',
+];
 
 const ROTATION_INTERVAL_MS = 6000;
 const FORM_ID = 'desktop-contact-form';
@@ -56,6 +62,8 @@ export function DesktopContact() {
               >
                 <img
                   src={source}
+                  srcSet={IMAGE_SRCSETS[index]}
+                  sizes="(min-width: 768px) 50vw, 0px"
                   alt={`Rice Republic contact gallery image ${index + 1}`}
                   className={cn(
                     'block h-full w-full object-cover brightness-75 transition-transform duration-1000 ease-in-out'
