@@ -69,6 +69,7 @@ export function ViewMenuButton({
       <button
         ref={buttonRef}
         onClick={onClick}
+        aria-label="View menu"
         className={cn(
           'group fixed right-[6%] z-80 flex items-center justify-center transition-transform active:scale-90 md:hidden',
           'animate-entrance-mobile'

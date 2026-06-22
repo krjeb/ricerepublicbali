@@ -140,12 +140,14 @@ export const MobileFavorites = () => {
         {/* ARROWS */}
         <button
           onClick={() => paginate(-1)}
+          aria-label="Previous dish"
           className="absolute top-1/2 left-2 translate-y-[25%] rounded-full"
         >
           <ChevronLeft size={48} strokeWidth={1.75} />
         </button>
         <button
           onClick={() => paginate(1)}
+          aria-label="Next dish"
           className="absolute top-1/2 right-2 translate-y-[25%] rounded-full"
         >
           <ChevronRight size={48} strokeWidth={1.75} />
