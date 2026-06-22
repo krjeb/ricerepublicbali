@@ -58,19 +58,18 @@ export function Hero() {
     <section className="relative h-screen w-full overflow-hidden">
       {/* MOBILE VIEW */}
       <div className="absolute inset-0 z-0 md:hidden">
-        <video
-          autoPlay
-          loop
-          muted
-          playsInline
-          preload="none"
-          className="absolute inset-0 z-0 h-full w-full object-cover"
-        >
-          <source src="/hero-video.webm" type="video/webm" />
-          <source src="/hero-video-optimized-v2.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-
+        {isLoaded && (
+          <video
+            autoPlay
+            loop
+            muted
+            playsInline
+            className="absolute inset-0 z-0 h-full w-full object-cover"
+          >
+            <source src="/hero-video.webm" type="video/webm" />
+            <source src="/hero-video-optimized-v2.mp4" type="video/mp4" />
+          </video>
+        )}
         <div className="absolute inset-0 z-10 bg-[#000000]/40" />
       </div>
 
