@@ -21,9 +21,9 @@
   --color-rrb-white: #ffffff;
   --color-bg-white: #f5f4f0;
 
-  --animate-card-in-mobile: card-in-mobile 2s 1s cubic-bezier(0.16, 1, 0.3, 1)
+  --animate-card-in-mobile: card-in-mobile 1s 1s cubic-bezier(0.16, 1, 0.3, 1)
     both;
-  --animate-card-in-desktop: card-in-desktop 2s 1s cubic-bezier(0.16, 1, 0.3, 1)
+  --animate-card-in-desktop: card-in-desktop 1s 1s cubic-bezier(0.16, 1, 0.3, 1)
     both;
 }
 

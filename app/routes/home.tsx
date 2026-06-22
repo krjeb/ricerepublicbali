@@ -47,7 +47,7 @@ export default function Home() {
 
     const show = () => {
       window.sessionStorage.setItem(deliveryPopupStorageKey, 'true');
-      setTimeout(() => setShowDelivery(true), 500);
+      setTimeout(() => setShowDelivery(true), 300);
     };
 
     if (document.readyState === 'complete') {
