@@ -6,7 +6,7 @@ import { MenuProvider } from './context/MenuContext';
 import { MenuOverlay } from './components/Home/QuickMenu';
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
-import '@fontsource-variable/inter';
+import interStyles from '@fontsource-variable/inter?inline';
 
 import appStyles from './app.css?inline';
 
@@ -162,7 +162,7 @@ export default function App() {
           href="/favicon-32x32.png"
         />
         <Meta />
-        <style dangerouslySetInnerHTML={{ __html: appStyles }} />
+        <style dangerouslySetInnerHTML={{ __html: interStyles + appStyles }} />
         <Links />
         <script
           type="application/ld+json"
