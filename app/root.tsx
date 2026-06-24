@@ -152,6 +152,18 @@ export default function App() {
         <link
           rel="icon"
           type="image/png"
+          sizes="192x192"
+          href="/favicon-192x192.png"
+        />
+        <link
+          rel="icon"
+          type="image/png"
+          sizes="144x144"
+          href="/favicon-144x144.png"
+        />
+        <link
+          rel="icon"
+          type="image/png"
           sizes="96x96"
           href="/favicon-96x96.png"
         />
