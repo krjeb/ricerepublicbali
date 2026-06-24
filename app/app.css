@@ -113,18 +113,22 @@ body {
 /* Animation for OnlineDelivery */
 @keyframes card-in-mobile {
   from {
+    opacity: 0.001;
     transform: translateY(50px) scale(0.95);
   }
   to {
+    opacity: 1;
     transform: translateY(0) scale(1);
   }
 }
 
 @keyframes card-in-desktop {
   from {
+    opacity: 0.005;
     transform: translateX(-50px) scale(0.95);
   }
   to {
+    opacity: 1;
     transform: translateX(0) scale(1);
   }
 }
