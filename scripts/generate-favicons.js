@@ -6,7 +6,7 @@ import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
-const logoPath = path.join(root, 'public', 'logo.png');
+const logoPath = path.join(root, 'public', 'logo-cropped.png');
 const BRAND_ORANGE = '#DD6A39';
 
 const sizes = [32, 48, 96, 144, 192, 512];
@@ -42,7 +42,7 @@ async function removeLogoBg(inputBuffer) {
 }
 
 async function generateCircularFavicon(size) {
-  const innerSize = Math.round(size * 0.92);
+  const innerSize = Math.round(size * 0.72);
   const padA = Math.floor((size - innerSize) / 2);
   const padB = size - innerSize - padA;
 
