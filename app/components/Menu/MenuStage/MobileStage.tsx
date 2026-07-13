@@ -216,7 +216,7 @@ export const MobileStage = ({
         <div className="pointer-events-none absolute top-[25.5%] right-2 z-110">
           <span
             className={cn(
-              'font-lazydog text-rrb-yellow text-[20px] leading-tight',
+              'font-lazydog text-rrb-yellow text-[clamp(16px,6vw,20px)] leading-tight',
               '[-webkit-text-stroke:3px_black] [paint-order:stroke_fill]',
               'filter-[drop-shadow(0_-2px_0_var(--color-black))]'
             )}
@@ -228,7 +228,7 @@ export const MobileStage = ({
         <div className="pointer-events-none absolute top-[65%] -left-4 z-40 -rotate-90">
           <span
             className={cn(
-              'font-lazydog text-rrb-yellow text-[20px] leading-tight',
+              'font-lazydog text-rrb-yellow text-[clamp(16px,6vw,20px)] leading-tight',
               '[-webkit-text-stroke:3px_black] [paint-order:stroke_fill]',
               'filter-[drop-shadow(0_-2px_0_var(--color-black))]'
             )}
@@ -314,7 +314,7 @@ export const MobileStage = ({
                         className={cn(
                           'font-inter text-rrb-yellow relative mx-auto flex h-[7svh] w-[72dvw] overflow-hidden',
                           'bg-rrb-white items-center justify-center border-[1.5px] border-black',
-                          'rounded-xs px-4 text-[16px] font-extrabold tracking-[2px] uppercase',
+                          'rounded-xs px-4 text-[clamp(14px,3vw,16px)] font-extrabold tracking-[1.5px] uppercase',
                           '[-webkit-text-stroke:2.5px_black] [paint-order:stroke_fill]'
                         )}
                         aria-label={`Focus ${item.topName} ${item.bottomName}`}

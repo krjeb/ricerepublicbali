@@ -37,7 +37,7 @@ export const ThumbnailCard = ({
           <span
             key={index}
             className={cn(
-              'font-inter text-[40px] leading-none font-extrabold tracking-normal text-[#fe6305] uppercase md:text-[40px] md:leading-[1.15] md:tracking-normal',
+              'font-inter text-[clamp(30px,8.75vw,40px)] leading-[1.15] font-extrabold tracking-normal text-[#fe6305] uppercase md:text-[clamp(20px,2.75vw,40px)] md:leading-[1.15] md:tracking-normal',
               '[-webkit-text-stroke:2px_black] [paint-order:stroke_fill]',
               index === 6 ? 'hidden md:block' : 'block'
             )}
