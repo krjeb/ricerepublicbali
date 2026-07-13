@@ -24,17 +24,17 @@ export const PriceTag = ({ variants, className }: PriceTagProps) => {
         <Fragment key={variant.name}>
           <div className="flex flex-1 flex-col items-center justify-start text-center">
             {/* Variant Name */}
-            <h4 className="text-2xl font-extrabold whitespace-nowrap">
+            <h4 className="text-[clamp(16px,4.5vw,24px)] leading-[1.75] font-extrabold whitespace-nowrap">
               {variant.name}
             </h4>
 
             {/* Description */}
-            <p className="-mt-1 text-xs font-bold md:font-semibold">
+            <p className="-mt-1 text-[clamp(10px,2.85vw,16px)] leading-[1.75] font-bold whitespace-nowrap md:font-semibold">
               {variant.description}
             </p>
 
             {/* Price */}
-            <span className="mt-1 -mb-1 text-3xl font-black">
+            <span className="mt-1 -mb-1 text-[clamp(22px,6vw,36px)] leading-[1.1] font-black">
               {variant.price}
             </span>
           </div>

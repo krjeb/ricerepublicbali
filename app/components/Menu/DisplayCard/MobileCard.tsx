@@ -155,11 +155,11 @@ export const MobileCard = ({
   return (
     <button
       type="button"
-      className="fixed inset-0 z-120 flex h-full w-full items-center justify-center bg-black/75 px-8 py-6"
+      className="fixed inset-0 z-120 flex h-dvh w-full items-center justify-center bg-black/75 px-8 py-6"
       onClick={onClose}
       aria-label="Close dish display card"
     >
-      <div className="pointer-events-none absolute inset-x-8 top-26 z-110 flex items-start justify-between bg-red-500/0">
+      <div className="pointer-events-none absolute inset-x-8 top-[12.5%] z-110 flex items-start justify-between bg-red-500/0">
         <span className="font-inter text-rrb-white text-[34px] leading-none font-extrabold drop-shadow-[0px_3px_0px_var(--color-black)] [-webkit-text-stroke:2px_black] [paint-order:stroke_fill]">
           {String(currentIndex + 1).padStart(2, '0')}/
           {String(allItems.length).padStart(2, '0')}
@@ -317,11 +317,14 @@ export const MobileCard = ({
               exit={{ opacity: 0 }}
               transition={{ type: 'tween', duration: 0.2, ease: 'easeOut' }}
               ref={priceTagRef}
-              className="absolute bottom-4 left-1/2 z-20 -translate-x-1/2 translate-y-[62%]"
+              className="absolute inset-x-0 bottom-4 z-20 flex translate-y-[62%] justify-center"
             >
               <PriceTag
                 variants={item.variants}
-                className={cn('shadow-[6px_0px_0px_var(--color-black)]')}
+                className={cn(
+                  'shadow-[6px_0px_0px_var(--color-black)]',
+                  item.variants.length > 1 && 'w-fit'
+                )}
               />
             </motion.div>
           </AnimatePresence>
