@@ -33,10 +33,10 @@ export function MobileAbout() {
               className="relative flex w-full justify-center overflow-visible text-center"
             >
               <div className="relative inline-flex items-center justify-center -space-y-9">
-                <span className="font-inter text-rrb-white relative z-10 text-[clamp(34px,17vw,69px)] font-extrabold tracking-normal whitespace-nowrap uppercase [-webkit-text-stroke:2px_#ffffff] [paint-order:stroke_fill]">
+                <span className="font-inter text-rrb-white relative z-10 text-[clamp(34px,17vw,74px)] font-extrabold tracking-normal whitespace-nowrap uppercase [-webkit-text-stroke:2px_#ffffff] [paint-order:stroke_fill]">
                   About Us
                 </span>
-                <span className="font-inter absolute inset-0 z-0 flex items-center justify-center pt-10.75 text-[clamp(34px,17vw,69px)] font-extrabold tracking-normal whitespace-nowrap text-[#fe6305] uppercase [-webkit-text-stroke:2.5px_#ffffff] [paint-order:stroke_fill]">
+                <span className="font-inter absolute inset-0 z-0 flex items-center justify-center pt-10.75 text-[clamp(34px,17vw,74px)] font-extrabold tracking-normal whitespace-nowrap text-[#fe6305] uppercase [-webkit-text-stroke:2.5px_#ffffff] [paint-order:stroke_fill]">
                   About Us
                 </span>
               </div>
@@ -46,8 +46,8 @@ export function MobileAbout() {
 
         <div className="relative z-10 -mt-6 max-h-[calc(100dvh-8rem)] overflow-y-auto pt-38 pb-12">
           <div className="relative mx-auto flex justify-center">
-            <div className="absolute bottom-7.75 -left-6.5 -rotate-90 bg-[#fe6305]">
-              <span className="font-inter text-rrb-white tracking-none text-[20px] font-bold filter-[drop-shadow(0px_-1px_0px_black)] [-webkit-text-stroke:2px_black] [paint-order:stroke_fill]">
+            <div className="absolute -top-8.5 left-1/2 z-20 -translate-x-1/2 bg-[#fe6305] px-2 pt-1">
+              <span className="font-inter text-rrb-white tracking-none text-[clamp(16px,10vw,20px)] font-bold filter-[drop-shadow(0px_-1px_0px_black)] [-webkit-text-stroke:2px_black] [paint-order:stroke_fill]">
                 Est. 2023
               </span>
             </div>
