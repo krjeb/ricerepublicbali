@@ -33,10 +33,10 @@ export function MobileAbout() {
               className="relative flex w-full justify-center overflow-visible text-center"
             >
               <div className="relative inline-flex items-center justify-center -space-y-9">
-                <span className="font-inter text-rrb-white relative z-10 text-[clamp(34px,20vw,69px)] font-extrabold tracking-normal whitespace-nowrap uppercase [-webkit-text-stroke:2px_#ffffff] [paint-order:stroke_fill]">
+                <span className="font-inter text-rrb-white relative z-10 text-[clamp(34px,17vw,69px)] font-extrabold tracking-normal whitespace-nowrap uppercase [-webkit-text-stroke:2px_#ffffff] [paint-order:stroke_fill]">
                   About Us
                 </span>
-                <span className="font-inter absolute inset-0 z-0 flex items-center justify-center pt-10.75 text-[clamp(34px,20vw,69px)] font-extrabold tracking-normal whitespace-nowrap text-[#fe6305] uppercase [-webkit-text-stroke:2.5px_#ffffff] [paint-order:stroke_fill]">
+                <span className="font-inter absolute inset-0 z-0 flex items-center justify-center pt-10.75 text-[clamp(34px,17vw,69px)] font-extrabold tracking-normal whitespace-nowrap text-[#fe6305] uppercase [-webkit-text-stroke:2.5px_#ffffff] [paint-order:stroke_fill]">
                   About Us
                 </span>
               </div>

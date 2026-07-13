@@ -49,7 +49,7 @@ export const OnlineDelivery = ({ onClose }: Props) => {
       >
         {/* TOP HEADER SECTION */}
         <div className="flex flex-col items-center text-center">
-          <h2 className="font-inter text-[24px] leading-none font-black tracking-wide text-black uppercase">
+          <h2 className="font-inter text-[clamp(1.125rem,5.5vw,1.5rem)] leading-none font-black tracking-wide text-black uppercase">
             WE'RE AVAILABLE IN
           </h2>
           <div className="mt-1 flex flex-row items-center justify-center">
@@ -115,17 +115,17 @@ export const OnlineDelivery = ({ onClose }: Props) => {
 
           {/* Text Content */}
           <div className="-mt-2 flex flex-col">
-            <h3 className="font-inter text-[11px] font-extrabold tracking-tight text-black">
+            <h3 className="font-inter text-[clamp(0.5625rem,2.8vw,0.6875rem)] font-extrabold tracking-tight whitespace-nowrap text-black">
               Rice Republic Bali, Canggu
             </h3>
             {/* Divider */}
             <div className="-mb-1 border-b border-dashed border-black/40 pt-1" />
             <div className="mt-2 flex items-center gap-1.5">
-              <span className="font-inter -mb-1 text-[11px] font-semibold tracking-tight text-black/80">
+              <span className="font-inter -mb-1 text-[clamp(0.5625rem,2.8vw,0.6875rem)] font-semibold tracking-tight whitespace-nowrap text-black/80">
                 Diantar dalam 25-35 min
               </span>
             </div>
-            <p className="font-inter mt-1 text-[11px] font-semibold tracking-tight text-black/80">
+            <p className="font-inter mt-1 text-[clamp(0.5625rem,2.8vw,0.6875rem)] font-semibold tracking-tight whitespace-nowrap text-black/80">
               Diskon 40%, maks. 116rb
             </p>
           </div>
@@ -149,11 +149,11 @@ export const OnlineDelivery = ({ onClose }: Props) => {
 
           {/* Text Content */}
           <div className="flex flex-col">
-            <h3 className="font-inter text-[11px] font-extrabold tracking-tight text-black">
+            <h3 className="font-inter text-[clamp(0.5625rem,2.8vw,0.6875rem)] font-extrabold tracking-tight whitespace-nowrap text-black">
               Rice Republic Bali - Umalas
             </h3>
             <div className="mt-0 flex flex-col items-start">
-              <div className="font-inter mt-0.5 flex items-center gap-0.5 text-[11px] font-semibold tracking-tight text-black/80">
+              <div className="font-inter mt-0.5 flex items-center gap-0.5 text-[clamp(0.5625rem,2.8vw,0.6875rem)] font-semibold tracking-tight whitespace-nowrap text-black/80">
                 <Star
                   size={12}
                   className="fill-rrb-orange text-rrb-orange -mt-0.5 drop-shadow-[0px_0px_4px_#00000010]"
@@ -161,7 +161,7 @@ export const OnlineDelivery = ({ onClose }: Props) => {
                 <span>4.5 (658) • $$$S • Rice</span>
               </div>
 
-              <span className="font-inter text-[11px] font-semibold tracking-tight text-black/80">
+              <span className="font-inter text-[clamp(0.5625rem,2.8vw,0.6875rem)] font-semibold tracking-tight whitespace-nowrap text-black/80">
                 Rp4.000 • From 16 mins
               </span>
             </div>
