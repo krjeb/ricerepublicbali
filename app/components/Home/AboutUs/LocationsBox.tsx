@@ -8,7 +8,8 @@ const LOCATIONS = [
     id: 0,
     name: 'JL. CANGGU PADANG LINJONG',
     img: '/images/canggu-storefront.webp',
-    srcSet: '/images/canggu-storefront-600w.webp 600w, /images/canggu-storefront-1000w.webp 1000w, /images/canggu-storefront.webp 1440w',
+    srcSet:
+      '/images/canggu-storefront-600w.webp 600w, /images/canggu-storefront-1000w.webp 1000w, /images/canggu-storefront.webp 1440w',
     alt: 'Rice Republic Canggu storefront exterior',
     position: 'center',
   },
@@ -16,7 +17,8 @@ const LOCATIONS = [
     id: 1,
     name: 'JL. DUKUH INDAH, UMALAS',
     img: '/images/umalas-storefront.webp',
-    srcSet: '/images/umalas-storefront-600w.webp 600w, /images/umalas-storefront-1000w.webp 1000w, /images/umalas-storefront.webp 1440w',
+    srcSet:
+      '/images/umalas-storefront-600w.webp 600w, /images/umalas-storefront-1000w.webp 1000w, /images/umalas-storefront.webp 1440w',
     alt: 'Rice Republic Umalas storefront exterior',
     position: 'bottom',
   },
@@ -68,7 +70,7 @@ export function LocationsBox() {
                   strokeWidth={3}
                   className="mt-1.5 text-black"
                 />
-                <span className="font-lazydog pt-1 text-lg leading-none tracking-tight md:text-xl">
+                <span className="font-lazydog pt-1 text-[clamp(0.75rem,4.5vw,1.125rem)] leading-none tracking-tight whitespace-nowrap">
                   {location.name}
                 </span>
               </li>
