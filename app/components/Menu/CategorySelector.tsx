@@ -96,7 +96,7 @@ export const CategorySelector = ({
           <button
             onClick={() => setIsOpen(!isOpen)}
             className={cn(
-              'font-inter text-rrb-white flex h-full w-full items-center justify-center bg-[#fe6305] text-3xl font-extrabold',
+              'font-inter text-rrb-white flex h-full w-full items-center justify-center bg-[#fe6305] text-[clamp(24px,7vw,30px)] font-extrabold',
               '[-webkit-text-stroke:4px_black] [paint-order:stroke_fill] [text-shadow:3.5px_3.5px_0px_var(--color-black)]'
             )}
           >
@@ -123,7 +123,7 @@ export const CategorySelector = ({
                       setIsOpen(false);
                     }}
                     className={cn(
-                      'text-rrb-white cursor-pointer border-t-3 border-black py-2 text-center text-3xl font-extrabold',
+                      'text-rrb-white cursor-pointer border-t-3 border-black py-2 text-center text-[clamp(24px,7vw,30px)] leading-[1.2] font-extrabold',
                       '[-webkit-text-stroke:3px_black] [paint-order:stroke_fill]'
                     )}
                   >
@@ -137,7 +137,7 @@ export const CategorySelector = ({
         {/* Column 3: Position Counter */}
         <div
           className={cn(
-            'font-inter text-rrb-white bg-rrb-yellow flex h-15 w-[26.5%] items-center justify-center border-y-3 border-black text-3xl font-extrabold',
+            'font-inter text-rrb-white bg-rrb-yellow flex h-15 w-[26.5%] items-center justify-center border-y-3 border-black text-[clamp(24px,7vw,30px)] font-extrabold',
             '[-webkit-text-stroke:4px_black] [paint-order:stroke_fill]'
           )}
         >
