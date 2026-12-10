@@ -1,87 +1,64 @@
-# Welcome to React Router!
+# Rice Republic Bali
 
-A modern, production-ready template for building full-stack React applications using React Router.
+The website for [Rice Republic Bali](https://www.ricerepublicbali.com), a fried rice and noodle restaurant with two locations in Canggu and Umalas. It shows the menu, directs visitors to delivery apps, and gives each location's hours and contact details.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+**Live:** https://www.ricerepublicbali.com
+
+![Home page on desktop and mobile](docs/screenshots/home.png)
 
 ## Features
 
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
+- **Home:** hero, favorite dishes, a quick-menu overlay, Google reviews carousel, online delivery links, and a contact form.
+- **Menu:** category selector with dish cards and photos.
+- **Gallery:** a layout that switches between two, three, and four columns, with a full-screen popup on mobile.
+- **Blog:** posts managed in Sanity, rendered server-side, with a `sitemap.xml` generated from the published posts.
+- **Contact form:** server-side email delivery through Nodemailer and Gmail SMTP, with validation and error handling.
+- **Local SEO:** `schema.org` structured data for both restaurants (address, coordinates, opening hours, price range, menu URL).
+- **Responsive by design:** separate desktop and mobile components for the navbar, footer, about, and gallery sections instead of one layout stretched across breakpoints.
 
-## Getting Started
+## Tech stack
 
-### Installation
+React 19, React Router v7 with server-side rendering, TypeScript, Tailwind CSS v4, Framer Motion, Sanity (blog content), Nodemailer, Vite, `vite-plugin-image-optimizer` and Sharp (WebP assets), Vercel Analytics and Speed Insights.
 
-Install the dependencies:
+## Getting started
+
+Requires Node 20 or later.
 
 ```bash
 npm install
+npm run dev        # http://localhost:5173
 ```
 
-### Development
+Create a `.env` file in the project root (never commit it):
 
-Start the development server with HMR:
+| Variable | Purpose |
+|---|---|
+| `VITE_SANITY_PROJECT_ID` | Sanity project to read blog posts from |
+| `CONTACT_TO_EMAIL` | Address that receives contact-form messages |
+| `GMAIL_USER` | Gmail account used to send the messages |
+| `GMAIL_PASSWORD` | Gmail app password for that account |
 
 ```bash
-npm run dev
+npm run build      # production build
+npm run start      # serve the build
+npm run typecheck  # React Router typegen and tsc
 ```
 
-Your application will be available at `http://localhost:5173`.
+A `Dockerfile` is included for container deployment.
 
-## Building for Production
-
-Create a production build:
-
-```bash
-npm run build
-```
-
-## Deployment
-
-### Docker Deployment
-
-To build and run using Docker:
-
-```bash
-docker build -t my-app .
-
-# Run the container
-docker run -p 3000:3000 my-app
-```
-
-The containerized application can be deployed to any platform that supports Docker, including:
-
-- AWS ECS
-- Google Cloud Run
-- Azure Container Apps
-- Digital Ocean App Platform
-- Fly.io
-- Railway
-
-### DIY Deployment
-
-If you're familiar with deploying Node applications, the built-in app server is production-ready.
-
-Make sure to deploy the output of `npm run build`
+## Project structure
 
 ```
-├── package.json
-├── package-lock.json (or pnpm-lock.yaml, or bun.lockb)
-├── build/
-│   ├── client/    # Static assets
-│   └── server/    # Server-side code
+app/
+├── components/   # Home, Menu, Gallery, About, Blog, Navbar, Footer sections
+├── routes/       # home, menu, gallery, about, blog, sitemap.xml
+├── sanity/       # Sanity client and rich-text rendering
+├── lib/          # helpers
+└── root.tsx      # app shell, navbar, footer, structured data
 ```
 
-## Styling
+See [`STRUCTURE.md`](STRUCTURE.md) for details.
 
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
+## Credits and license
 
----
-
-Built with ❤️ using React Router.
+Designed and built by Kristofer Thajeb for Rice Republic Bali. Code © 2026 Kristofer Thajeb. The logo, photography, fonts, and menu content belong to Rice Republic Bali and are not licensed for reuse.
